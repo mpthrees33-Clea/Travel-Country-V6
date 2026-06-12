@@ -9,7 +9,17 @@ function layerKey(loadout: Loadout, layerSlots: string[]): string | null {
   return slot.primary.variant;
 }
 
-export function Avatar({ loadout, pose }: { loadout: Loadout; pose: Pose }) {
+export type Figure = "a" | "b";
+
+export function Avatar({
+  loadout,
+  pose,
+  figure = "a"
+}: {
+  loadout: Loadout;
+  pose: Pose;
+  figure?: Figure;
+}) {
   const layers = LAYER_MAP[pose];
 
   return (
@@ -27,7 +37,7 @@ export function Avatar({ loadout, pose }: { loadout: Loadout; pose: Pose }) {
           <line x1="0" y1="430" x2="300" y2="430" stroke="#D9CFB8" strokeWidth="1.5" />
 
           {/* Base body — always rendered */}
-          <BaseBody pose={pose} />
+          <BaseBody pose={pose} figure={figure} />
 
           {/* Stacked clothing layers */}
           {layers.order.map((slotKey) => {
@@ -56,7 +66,25 @@ export function Avatar({ loadout, pose }: { loadout: Loadout; pose: Pose }) {
   );
 }
 
-function BaseBody({ pose }: { pose: Pose }) {
+// Figure B shares figure A's coordinate frame (head center, shoulder line,
+// hem heights) so every clothing layer fits both silhouettes unchanged.
+function Hair({ cx, cy, r }: { cx: number; cy: number; r: number }) {
+  return (
+    <path
+      d={`M ${cx - r} ${cy}
+          a ${r} ${r} 0 0 1 ${r * 2} 0
+          v ${r * 1.1}
+          q -${r * 0.35} ${r * 0.45} -${r * 0.7} 0
+          q -${r * 0.3} -${r * 0.6} -${r * 0.6} 0
+          q -${r * 0.35} ${r * 0.45} -${r * 0.7} 0
+          Z`}
+      fill="#5a4632"
+    />
+  );
+}
+
+function BaseBody({ pose, figure }: { pose: Pose; figure: Figure }) {
+  const slim = figure === "b";
   if (pose === "kayak") {
     return (
       <g>
@@ -66,11 +94,12 @@ function BaseBody({ pose }: { pose: Pose }) {
         <ellipse cx="150" cy="370" rx="125" ry="22" fill="#0e7c89" />
         <ellipse cx="150" cy="362" rx="120" ry="16" fill="#0a6b75" />
         {/* Body, seated */}
-        <circle cx="150" cy="170" r="38" fill="#e8c9a8" />
-        <rect x="120" y="205" width="60" height="120" rx="14" fill="#3a3a3a" />
+        {slim && <Hair cx={150} cy={170} r={36} />}
+        <circle cx="150" cy="170" r={slim ? 35 : 38} fill="#e8c9a8" />
+        <rect x={slim ? 124 : 120} y="205" width={slim ? 52 : 60} height="120" rx="14" fill="#3a3a3a" />
         {/* Arms */}
-        <rect x="92" y="220" width="20" height="80" rx="10" fill="#3a3a3a" transform="rotate(-22 102 260)" />
-        <rect x="188" y="220" width="20" height="80" rx="10" fill="#3a3a3a" transform="rotate(22 198 260)" />
+        <rect x={slim ? 96 : 92} y="220" width={slim ? 18 : 20} height="80" rx="10" fill="#3a3a3a" transform="rotate(-22 102 260)" />
+        <rect x="188" y="220" width={slim ? 18 : 20} height="80" rx="10" fill="#3a3a3a" transform="rotate(22 198 260)" />
         {/* Paddle suggestion handled by layer */}
       </g>
     );
@@ -84,15 +113,16 @@ function BaseBody({ pose }: { pose: Pose }) {
         <rect x="105" y="430" width="90" height="6" rx="2" fill="#1a1a1a" />
         <rect x="105" y="442" width="90" height="6" rx="2" fill="#1a1a1a" />
         {/* Legs */}
-        <rect x="130" y="350" width="16" height="85" fill="#2a3340" />
-        <rect x="154" y="350" width="16" height="85" fill="#2a3340" />
+        <rect x={slim ? 132 : 130} y="350" width={slim ? 14 : 16} height="85" fill="#2a3340" />
+        <rect x="154" y="350" width={slim ? 14 : 16} height="85" fill="#2a3340" />
         {/* Torso */}
-        <rect x="118" y="240" width="64" height="125" rx="16" fill="#2a3340" />
+        <rect x={slim ? 122 : 118} y="240" width={slim ? 56 : 64} height="125" rx="16" fill="#2a3340" />
         {/* Head */}
-        <circle cx="150" cy="200" r="34" fill="#e8c9a8" />
+        {slim && <Hair cx={150} cy={200} r={33} />}
+        <circle cx="150" cy="200" r={slim ? 32 : 34} fill="#e8c9a8" />
         {/* Arms */}
-        <rect x="95" y="250" width="20" height="90" rx="10" fill="#2a3340" />
-        <rect x="185" y="250" width="20" height="90" rx="10" fill="#2a3340" />
+        <rect x={slim ? 99 : 95} y="250" width={slim ? 18 : 20} height="90" rx="10" fill="#2a3340" />
+        <rect x="185" y="250" width={slim ? 18 : 20} height="90" rx="10" fill="#2a3340" />
       </g>
     );
   }
@@ -102,17 +132,18 @@ function BaseBody({ pose }: { pose: Pose }) {
       {/* Ground line shadow */}
       <ellipse cx="150" cy="428" rx="55" ry="6" fill="#00000022" />
       {/* Legs */}
-      <rect x="128" y="320" width="18" height="105" rx="3" fill="#2f2a26" />
-      <rect x="154" y="320" width="18" height="105" rx="3" fill="#2f2a26" />
+      <rect x={slim ? 130 : 128} y="320" width={slim ? 16 : 18} height="105" rx="3" fill="#2f2a26" />
+      <rect x="154" y="320" width={slim ? 16 : 18} height="105" rx="3" fill="#2f2a26" />
       {/* Torso */}
-      <rect x="116" y="200" width="68" height="135" rx="18" fill="#3a342f" />
+      <rect x={slim ? 121 : 116} y="200" width={slim ? 58 : 68} height="135" rx="18" fill="#3a342f" />
       {/* Head */}
-      <circle cx="150" cy="158" r="36" fill="#e8c9a8" />
+      {slim && <Hair cx={150} cy={158} r={35} />}
+      <circle cx="150" cy="158" r={slim ? 34 : 36} fill="#e8c9a8" />
       {/* Neck */}
       <rect x="140" y="186" width="20" height="20" fill="#d4b08c" />
       {/* Arms */}
-      <rect x="92" y="208" width="20" height="115" rx="10" fill="#3a342f" />
-      <rect x="188" y="208" width="20" height="115" rx="10" fill="#3a342f" />
+      <rect x={slim ? 96 : 92} y="208" width={slim ? 18 : 20} height="115" rx="10" fill="#3a342f" />
+      <rect x={slim ? 186 : 188} y="208" width={slim ? 18 : 20} height="115" rx="10" fill="#3a342f" />
     </g>
   );
 }

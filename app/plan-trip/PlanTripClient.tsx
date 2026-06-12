@@ -236,7 +236,7 @@ export function PlanTripClient() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
             <div className="md:col-span-5 print:hidden">
               <div className="md:sticky md:top-28">
-                <Avatar loadout={loadout} pose={poseFor(loadout.query.activity)} />
+                <Avatar loadout={loadout} pose={poseFor(loadout.query.activity)} figure={profile.figure} />
                 <div className="mt-6 text-center text-[11px] text-ink-muted">
                   {source === "ai"
                     ? "Parsed by Claude · refined with your filters"
