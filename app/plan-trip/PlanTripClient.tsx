@@ -1,15 +1,17 @@
 "use client";
 import { useState, useTransition } from "react";
 import { Avatar } from "@/components/Avatar/Avatar";
+import { GearSheet } from "@/components/GearSheet/GearSheet";
 import { ProfilePanel } from "@/components/TripPlanner/ProfilePanel";
 import { Chip, Group } from "@/snippets/Chip";
-import { GearChecklistItem } from "@/snippets/GearChecklistItem";
 import { ProductCard } from "@/snippets/ProductCard";
 import { useShopperProfile } from "@/lib/local-store";
 import {
   Activity,
   Condition,
   Duration,
+  GearSlot,
+  Product,
   Season,
   TripParams,
   Loadout
@@ -85,6 +87,29 @@ export function PlanTripClient() {
     setLoadout(null);
     setSource("");
     setWeatherStatus("skipped");
+  }
+
+  // Swap an alternative in as the slot's primary; the avatar cross-fades
+  // automatically because its layers key off the primary's variant.
+  function swapProduct(slot: GearSlot, product: Product) {
+    setLoadout((prev) => {
+      if (!prev) return prev;
+      return {
+        ...prev,
+        slots: prev.slots.map((s) =>
+          s.slot === slot
+            ? {
+                ...s,
+                primary: product,
+                alternatives: [
+                  ...(s.primary ? [s.primary] : []),
+                  ...s.alternatives.filter((a) => a.id !== product.id)
+                ]
+              }
+            : s
+        )
+      };
+    });
   }
 
   return (
@@ -209,7 +234,7 @@ export function PlanTripClient() {
       {loadout && (
         <section className="container-page pb-24">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
-            <div className="md:col-span-5">
+            <div className="md:col-span-5 print:hidden">
               <div className="md:sticky md:top-28">
                 <Avatar loadout={loadout} pose={poseFor(loadout.query.activity)} />
                 <div className="mt-6 text-center text-[11px] text-ink-muted">
@@ -224,47 +249,25 @@ export function PlanTripClient() {
             <div className="md:col-span-7">
               <p className="eyebrow mb-2">Loadout</p>
               <h2 className="font-serif mb-1">
-                {loadout.query.destination
-                  ? `For ${loadout.query.destination}`
-                  : `Your ${ACTIVITY_LABEL[loadout.query.activity]} kit`}
+                Your {ACTIVITY_LABEL[loadout.query.activity]} kit
               </h2>
-              <p className="text-ink-muted mb-2">
+              <p className="text-ink-muted mb-6">
                 {loadout.query.season && SEASON_LABEL[loadout.query.season] + " · "}
                 {loadout.query.duration && DURATION_LABEL[loadout.query.duration]}
                 {loadout.query.conditions && loadout.query.conditions.length > 0
                   ? " · " + loadout.query.conditions.map((c) => CONDITION_LABEL[c]).join(", ")
                   : ""}
               </p>
-              {loadout.weather && (
-                <p className="text-sm text-ink-muted mb-2">{loadout.weather.summary.text}</p>
-              )}
-              {weatherStatus === "unavailable" && loadout.query.destination && (
-                <p className="text-[11px] text-ink-muted mb-2">
-                  Couldn&rsquo;t fetch weather for &ldquo;{loadout.query.destination}&rdquo; — using season defaults.
-                </p>
-              )}
-              {loadout.note && (
-                <p className="font-serif italic text-lg mb-6">&ldquo;{loadout.note}&rdquo;</p>
-              )}
-              <div className="mb-6" />
 
-              <div className="bg-surface border border-rule p-6">
-                {loadout.slots.map((s) => (
-                  <GearChecklistItem key={s.slot} label={s.label} product={s.primary} />
-                ))}
-              </div>
+              <GearSheet
+                loadout={loadout}
+                profile={profile}
+                weatherStatus={weatherStatus}
+                onSwap={swapProduct}
+                onEdit={reset}
+              />
 
-              <div className="mt-6 flex flex-wrap gap-3">
-                <button onClick={reset} className="btn btn-ghost text-sm">
-                  ← Edit trip
-                </button>
-                <button onClick={() => window.print()} className="btn btn-ghost text-sm">
-                  Print checklist
-                </button>
-                <button className="btn btn-primary text-sm">Add loadout to cart</button>
-              </div>
-
-              <div className="mt-12">
+              <div className="mt-12 print:hidden">
                 <p className="eyebrow mb-4">Full picks</p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   {loadout.slots

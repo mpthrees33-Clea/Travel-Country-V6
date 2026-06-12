@@ -55,3 +55,19 @@
     @apply uppercase tracking-[0.18em] text-[11px] text-ink-muted;
   }
 }
+
+/* Print: the gear sheet becomes a clean packing list. */
+@media print {
+  header,
+  footer,
+  .print\:hidden {
+    display: none !important;
+  }
+  .gear-sheet select,
+  .gear-sheet button {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}
