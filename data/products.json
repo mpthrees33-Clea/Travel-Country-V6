@@ -7,9 +7,90 @@
     "category": "outerwear",
     "slot": "shell",
     "variant": "shell-hooded",
-    "tags": ["hike", "backpack", "wet", "spring", "fall"],
+    "tags": [
+      "hike",
+      "backpack",
+      "wet",
+      "spring",
+      "fall"
+    ],
     "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&q=80",
-    "description": "Three-layer H2No waterproof shell. The do-it-all wet-weather jacket — packs into its own pocket."
+    "description": "Three-layer H2No waterproof shell. The do-it-all wet-weather jacket — packs into its own pocket.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      }
+    ]
   },
   {
     "id": "patagonia-nano-puff-jacket",
@@ -19,9 +100,90 @@
     "category": "outerwear",
     "slot": "insulation",
     "variant": "insulation-puffy",
-    "tags": ["hike", "backpack", "cold", "fall", "winter"],
+    "tags": [
+      "hike",
+      "backpack",
+      "cold",
+      "fall",
+      "winter"
+    ],
     "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
-    "description": "60g PrimaLoft Gold synthetic insulation. Warm when wet, packs down to a grapefruit."
+    "description": "60g PrimaLoft Gold synthetic insulation. Warm when wet, packs down to a grapefruit.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-nano-puff-jacket-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      }
+    ]
   },
   {
     "id": "arcteryx-beta-lt-jacket",
@@ -31,9 +193,90 @@
     "category": "outerwear",
     "slot": "shell",
     "variant": "shell-technical",
-    "tags": ["hike", "climb", "wet", "fall", "winter"],
+    "tags": [
+      "hike",
+      "climb",
+      "wet",
+      "fall",
+      "winter"
+    ],
     "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
-    "description": "Gore-Tex with tree-bark dry technology. Athletic alpine fit for high-output days."
+    "description": "Gore-Tex with tree-bark dry technology. Athletic alpine fit for high-output days.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "arcteryx-beta-lt-jacket-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-beta-lt-jacket-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "canada-goose-expedition-parka",
@@ -43,9 +286,88 @@
     "category": "outerwear",
     "slot": "parka",
     "variant": "insulation-parka",
-    "tags": ["snow", "cold", "winter"],
+    "tags": [
+      "snow",
+      "cold",
+      "winter"
+    ],
     "image": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=800&q=80",
-    "description": "Heritage parka rated for the harshest cold. 625-fill-power down, coyote ruff."
+    "description": "Heritage parka rated for the harshest cold. 625-fill-power down, coyote ruff.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "canada-goose-expedition-parka-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "canada-goose-expedition-parka-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "canada-goose-expedition-parka-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "canada-goose-expedition-parka-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "canada-goose-expedition-parka-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "canada-goose-expedition-parka-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "canada-goose-expedition-parka-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "canada-goose-expedition-parka-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "canada-goose-expedition-parka-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "canada-goose-expedition-parka-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "canada-goose-expedition-parka-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "canada-goose-expedition-parka-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      }
+    ]
   },
   {
     "id": "prana-stretch-zion-pant",
@@ -55,9 +377,100 @@
     "category": "clothing",
     "slot": "pants",
     "variant": "pants-hiking",
-    "tags": ["hike", "climb", "travel"],
+    "tags": [
+      "hike",
+      "climb",
+      "travel"
+    ],
     "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
-    "description": "The cult-favorite climbing/hiking pant. DWR finish, gusseted crotch, low-bulk waistband."
+    "description": "The cult-favorite climbing/hiking pant. DWR finish, gusseted crotch, low-bulk waistband.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "prana-stretch-zion-pant-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "prana-stretch-zion-pant-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "prana-stretch-zion-pant-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "prana-stretch-zion-pant-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "prana-stretch-zion-pant-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "prana-stretch-zion-pant-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "prana-stretch-zion-pant-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "prana-stretch-zion-pant-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "prana-stretch-zion-pant-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "prana-stretch-zion-pant-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "prana-stretch-zion-pant-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "prana-stretch-zion-pant-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "prana-stretch-zion-pant-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "prana-stretch-zion-pant-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      }
+    ]
   },
   {
     "id": "patagonia-quandary-pant",
@@ -67,9 +480,100 @@
     "category": "clothing",
     "slot": "pants",
     "variant": "pants-hiking",
-    "tags": ["hike", "travel", "summer"],
+    "tags": [
+      "hike",
+      "travel",
+      "summer"
+    ],
     "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
-    "description": "Lightweight nylon trail pant with stretch. UPF 50+ sun protection."
+    "description": "Lightweight nylon trail pant with stretch. UPF 50+ sun protection.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "patagonia-quandary-pant-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-quandary-pant-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-quandary-pant-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-quandary-pant-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-quandary-pant-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-quandary-pant-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-quandary-pant-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-quandary-pant-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-quandary-pant-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-quandary-pant-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-quandary-pant-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-quandary-pant-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-quandary-pant-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-quandary-pant-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      }
+    ]
   },
   {
     "id": "smartwool-classic-thermal-merino-base-layer",
@@ -79,9 +583,90 @@
     "category": "clothing",
     "slot": "baselayer",
     "variant": "baselayer-merino",
-    "tags": ["hike", "snow", "cold", "winter", "fall"],
+    "tags": [
+      "hike",
+      "snow",
+      "cold",
+      "winter",
+      "fall"
+    ],
     "image": "https://images.unsplash.com/photo-1542327897-d73f4005b533?w=800&q=80",
-    "description": "250 g/m² merino crew. Doesn't stink, regulates temperature like magic."
+    "description": "250 g/m² merino crew. Doesn't stink, regulates temperature like magic.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "smartwool-classic-thermal-merino-base-layer-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      }
+    ]
   },
   {
     "id": "patagonia-r1-pullover",
@@ -91,9 +676,89 @@
     "category": "clothing",
     "slot": "midlayer",
     "variant": "midlayer-fleece",
-    "tags": ["hike", "climb", "fall", "winter"],
+    "tags": [
+      "hike",
+      "climb",
+      "fall",
+      "winter"
+    ],
     "image": "https://images.unsplash.com/photo-1611464908623-07f19927264e?w=800&q=80",
-    "description": "Hollow-core fleece that breathes uphill and warms on belay."
+    "description": "Hollow-core fleece that breathes uphill and warms on belay.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-r1-pullover-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-r1-pullover-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-r1-pullover-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-r1-pullover-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "patagonia-r1-pullover-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "patagonia-r1-pullover-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-r1-pullover-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-r1-pullover-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-r1-pullover-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-r1-pullover-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-r1-pullover-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-r1-pullover-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      }
+    ]
   },
   {
     "id": "salomon-quest-4-gtx",
@@ -103,9 +768,153 @@
     "category": "footwear",
     "slot": "boots",
     "variant": "boots-mid",
-    "tags": ["hike", "backpack"],
+    "tags": [
+      "hike",
+      "backpack"
+    ],
     "image": "https://images.unsplash.com/photo-1542840411-fe5d246fffd7?w=800&q=80",
-    "description": "Mid-cut backpacking boot with Gore-Tex and a Contagrip sole that holds anything."
+    "description": "Mid-cut backpacking boot with Gore-Tex and a Contagrip sole that holds anything.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "salomon-quest-4-gtx-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "salomon-quest-4-gtx-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "salomon-quest-4-gtx-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
   },
   {
     "id": "merrell-moab-3",
@@ -115,9 +924,153 @@
     "category": "footwear",
     "slot": "boots",
     "variant": "boots-mid",
-    "tags": ["hike", "travel"],
+    "tags": [
+      "hike",
+      "travel"
+    ],
     "image": "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=800&q=80",
-    "description": "Comfort-first hiker. Vibram sole, Merrell air cushion in the heel."
+    "description": "Comfort-first hiker. Vibram sole, Merrell air cushion in the heel.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "merrell-moab-3-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-moab-3-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-moab-3-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-moab-3-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "merrell-moab-3-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "merrell-moab-3-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-moab-3-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "merrell-moab-3-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "merrell-moab-3-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "merrell-moab-3-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-moab-3-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-moab-3-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-moab-3-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-moab-3-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-moab-3-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "merrell-moab-3-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "merrell-moab-3-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-moab-3-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-moab-3-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "merrell-moab-3-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-moab-3-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-moab-3-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-moab-3-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      }
+    ]
   },
   {
     "id": "keen-targhee-iii",
@@ -127,9 +1080,153 @@
     "category": "footwear",
     "slot": "boots",
     "variant": "boots-low",
-    "tags": ["hike", "travel"],
+    "tags": [
+      "hike",
+      "travel"
+    ],
     "image": "https://images.unsplash.com/photo-1574290292946-2cb8d2bc945a?w=800&q=80",
-    "description": "Low-cut waterproof hiker, wide toe box, perfect for day trips."
+    "description": "Low-cut waterproof hiker, wide toe box, perfect for day trips.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "keen-targhee-iii-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iii-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "keen-targhee-iii-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "keen-targhee-iii-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "keen-targhee-iii-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "keen-targhee-iii-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "keen-targhee-iii-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iii-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "keen-targhee-iii-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "keen-targhee-iii-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iii-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "keen-targhee-iii-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "keen-targhee-iii-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "keen-targhee-iii-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "keen-targhee-iii-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iii-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "keen-targhee-iii-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "keen-targhee-iii-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iii-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "keen-targhee-iii-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "keen-targhee-iii-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "keen-targhee-iii-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iii-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      }
+    ]
   },
   {
     "id": "chaco-z-cloud-sandal",
@@ -139,9 +1236,155 @@
     "category": "footwear",
     "slot": "boots",
     "variant": "boots-sandal",
-    "tags": ["paddle", "travel", "summer", "water"],
+    "tags": [
+      "paddle",
+      "travel",
+      "summer",
+      "water"
+    ],
     "image": "https://images.unsplash.com/photo-1564701173-3893f4c8b95c?w=800&q=80",
-    "description": "Padded LUVSEAT footbed. The Florida do-everything sandal."
+    "description": "Padded LUVSEAT footbed. The Florida do-everything sandal.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "chaco-z-cloud-sandal-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "chaco-z-cloud-sandal-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "teva-hurricane-xlt2",
@@ -151,9 +1394,155 @@
     "category": "footwear",
     "slot": "boots",
     "variant": "boots-sandal",
-    "tags": ["paddle", "travel", "summer", "water"],
+    "tags": [
+      "paddle",
+      "travel",
+      "summer",
+      "water"
+    ],
     "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
-    "description": "Quick-dry sport sandal. Cushioned EVA midsole, recycled webbing."
+    "description": "Quick-dry sport sandal. Cushioned EVA midsole, recycled webbing.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "teva-hurricane-xlt2-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "teva-hurricane-xlt2-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "teva-hurricane-xlt2-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      }
+    ]
   },
   {
     "id": "osprey-atmos-ag-65",
@@ -163,9 +1552,21 @@
     "category": "gear",
     "slot": "pack",
     "variant": "pack-large",
-    "tags": ["backpack", "multiday"],
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
     "image": "https://images.unsplash.com/photo-1581791534100-5e8b1de63b18?w=800&q=80",
-    "description": "Anti-Gravity suspension makes 35 lb feel like 25. The gold standard for multi-day."
+    "description": "Anti-Gravity suspension makes 35 lb feel like 25. The gold standard for multi-day.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-atmos-ag-65-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "osprey-talon-22",
@@ -175,9 +1576,21 @@
     "category": "gear",
     "slot": "pack",
     "variant": "pack-day",
-    "tags": ["hike", "travel"],
+    "tags": [
+      "hike",
+      "travel"
+    ],
     "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
-    "description": "Lightweight day pack with AirScape back panel and BioStretch harness."
+    "description": "Lightweight day pack with AirScape back panel and BioStretch harness.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-talon-22-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 8
+      }
+    ]
   },
   {
     "id": "gregory-baltoro-75",
@@ -187,9 +1600,21 @@
     "category": "gear",
     "slot": "pack",
     "variant": "pack-large",
-    "tags": ["backpack", "multiday"],
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
     "image": "https://images.unsplash.com/photo-1437207601663-92e5b29ce4d1?w=800&q=80",
-    "description": "Hauler-class pack with the Response A3 suspension. For loads that test you."
+    "description": "Hauler-class pack with the Response A3 suspension. For loads that test you.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "gregory-baltoro-75-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "patagonia-houdini-windbreaker",
@@ -199,9 +1624,89 @@
     "category": "outerwear",
     "slot": "shell",
     "variant": "shell-light",
-    "tags": ["hike", "travel", "summer", "spring"],
+    "tags": [
+      "hike",
+      "travel",
+      "summer",
+      "spring"
+    ],
     "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
-    "description": "3.5-oz wind shell that stuffs into its own chest pocket."
+    "description": "3.5-oz wind shell that stuffs into its own chest pocket.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-houdini-windbreaker-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-houdini-windbreaker-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      }
+    ]
   },
   {
     "id": "buff-coolnet-headwear",
@@ -211,9 +1716,23 @@
     "category": "clothing",
     "slot": "headwear",
     "variant": "headwear-buff",
-    "tags": ["hike", "paddle", "summer", "hot"],
+    "tags": [
+      "hike",
+      "paddle",
+      "summer",
+      "hot"
+    ],
     "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
-    "description": "UPF 50+ tube. Wear it 12 ways."
+    "description": "UPF 50+ tube. Wear it 12 ways.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "buff-coolnet-headwear-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
   },
   {
     "id": "outdoor-research-sun-hat",
@@ -223,9 +1742,24 @@
     "category": "clothing",
     "slot": "headwear",
     "variant": "headwear-sunhat",
-    "tags": ["hike", "paddle", "summer", "hot", "travel"],
+    "tags": [
+      "hike",
+      "paddle",
+      "summer",
+      "hot",
+      "travel"
+    ],
     "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=800&q=80",
-    "description": "Wide-brim sun hat with detachable cape. Built for the Florida sun."
+    "description": "Wide-brim sun hat with detachable cape. Built for the Florida sun.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "outdoor-research-sun-hat-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 7
+      }
+    ]
   },
   {
     "id": "smartwool-merino-beanie",
@@ -235,9 +1769,24 @@
     "category": "clothing",
     "slot": "headwear",
     "variant": "headwear-beanie",
-    "tags": ["snow", "cold", "winter", "hike", "fall"],
+    "tags": [
+      "snow",
+      "cold",
+      "winter",
+      "hike",
+      "fall"
+    ],
     "image": "https://images.unsplash.com/photo-1517941875544-d8b1d4f48b3a?w=800&q=80",
-    "description": "Itch-free 100% merino beanie. The one you'll never lose."
+    "description": "Itch-free 100% merino beanie. The one you'll never lose.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "smartwool-merino-beanie-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 8
+      }
+    ]
   },
   {
     "id": "petzl-actik-core-headlamp",
@@ -247,9 +1796,23 @@
     "category": "gear",
     "slot": "headlamp",
     "variant": "accessory-headlamp",
-    "tags": ["hike", "backpack", "climb", "multiday"],
+    "tags": [
+      "hike",
+      "backpack",
+      "climb",
+      "multiday"
+    ],
     "image": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=800&q=80",
-    "description": "450 lumens, rechargeable Core battery. The everyday alpine headlamp."
+    "description": "450 lumens, rechargeable Core battery. The everyday alpine headlamp.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "petzl-actik-core-headlamp-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 5
+      }
+    ]
   },
   {
     "id": "bd-momentum-climbing-shoe",
@@ -259,9 +1822,152 @@
     "category": "footwear",
     "slot": "climbing-shoes",
     "variant": "boots-climbing",
-    "tags": ["climb"],
+    "tags": [
+      "climb"
+    ],
     "image": "https://images.unsplash.com/photo-1522163182402-834f871fd851?w=800&q=80",
-    "description": "All-day comfort climbing shoe with engineered knit upper."
+    "description": "All-day comfort climbing shoe with engineered knit upper.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "bd-momentum-climbing-shoe-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "bd-solution-guide-harness",
@@ -271,9 +1977,20 @@
     "category": "gear",
     "slot": "harness",
     "variant": "accessory-harness",
-    "tags": ["climb"],
+    "tags": [
+      "climb"
+    ],
     "image": "https://images.unsplash.com/photo-1543285198-3af15c4592ce?w=800&q=80",
-    "description": "Trad-ready harness with four pressure-molded gear loops."
+    "description": "Trad-ready harness with four pressure-molded gear loops.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "bd-solution-guide-harness-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 8
+      }
+    ]
   },
   {
     "id": "petzl-meteor-helmet",
@@ -283,9 +2000,20 @@
     "category": "gear",
     "slot": "helmet-climbing",
     "variant": "headwear-helmet",
-    "tags": ["climb"],
+    "tags": [
+      "climb"
+    ],
     "image": "https://images.unsplash.com/photo-1564415900645-8d039c8e8a8a?w=800&q=80",
-    "description": "Ultralight, well-ventilated helmet that you'll actually wear."
+    "description": "Ultralight, well-ventilated helmet that you'll actually wear.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "petzl-meteor-helmet-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "bd-chalk-bag",
@@ -295,9 +2023,20 @@
     "category": "gear",
     "slot": "chalk-bag",
     "variant": "accessory-chalkbag",
-    "tags": ["climb"],
+    "tags": [
+      "climb"
+    ],
     "image": "https://images.unsplash.com/photo-1564769662533-4f00a87b4056?w=800&q=80",
-    "description": "Classic fleece-lined chalk bag with brush slot and zip pocket."
+    "description": "Classic fleece-lined chalk bag with brush slot and zip pocket.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "bd-chalk-bag-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 1
+      }
+    ]
   },
   {
     "id": "sterling-evolution-velocity-rope",
@@ -307,9 +2046,20 @@
     "category": "gear",
     "slot": "rope",
     "variant": "accessory-rope",
-    "tags": ["climb"],
+    "tags": [
+      "climb"
+    ],
     "image": "https://images.unsplash.com/photo-1601762603339-fd61e28b698a?w=800&q=80",
-    "description": "60 m dry-treated workhorse single rope. Great hand and durability."
+    "description": "60 m dry-treated workhorse single rope. Great hand and durability.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "sterling-evolution-velocity-rope-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 5
+      }
+    ]
   },
   {
     "id": "hobie-mirage-passport-12",
@@ -319,9 +2069,20 @@
     "category": "paddle",
     "slot": "kayak",
     "variant": "vessel-kayak",
-    "tags": ["paddle"],
+    "tags": [
+      "paddle"
+    ],
     "image": "https://images.unsplash.com/photo-1502920514313-52581002a659?w=800&q=80",
-    "description": "Pedal-driven kayak from Orlando's only fully-stocked Hobie dealer. Hands-free fishing."
+    "description": "Pedal-driven kayak from Orlando's only fully-stocked Hobie dealer. Hands-free fishing.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "hobie-mirage-passport-12-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "werner-camano-paddle",
@@ -331,9 +2092,20 @@
     "category": "paddle",
     "slot": "paddle",
     "variant": "accessory-paddle",
-    "tags": ["paddle"],
+    "tags": [
+      "paddle"
+    ],
     "image": "https://images.unsplash.com/photo-1545486332-9e0999c535b2?w=800&q=80",
-    "description": "Mid-sized fiberglass blade. The do-everything touring paddle."
+    "description": "Mid-sized fiberglass blade. The do-everything touring paddle.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "werner-camano-paddle-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "nrs-chinook-pfd",
@@ -343,9 +2115,21 @@
     "category": "paddle",
     "slot": "pfd",
     "variant": "torso-pfd",
-    "tags": ["paddle", "water"],
+    "tags": [
+      "paddle",
+      "water"
+    ],
     "image": "https://images.unsplash.com/photo-1545566239-0b00b80b9b2d?w=800&q=80",
-    "description": "Mesh-back fishing PFD with seven pockets and lash points."
+    "description": "Mesh-back fishing PFD with seven pockets and lash points.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "nrs-chinook-pfd-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "big-green-egg-large",
@@ -355,9 +2139,20 @@
     "category": "cooking",
     "slot": "cooking",
     "variant": "accessory-grill",
-    "tags": ["cooking"],
+    "tags": [
+      "cooking"
+    ],
     "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80",
-    "description": "The kamado-style ceramic cooker. Free Central FL delivery from our showroom."
+    "description": "The kamado-style ceramic cooker. Free Central FL delivery from our showroom.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "big-green-egg-large-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 0
+      }
+    ]
   },
   {
     "id": "msr-pocket-rocket-2",
@@ -367,9 +2162,22 @@
     "category": "gear",
     "slot": "stove",
     "variant": "accessory-stove",
-    "tags": ["backpack", "multiday", "climb"],
+    "tags": [
+      "backpack",
+      "multiday",
+      "climb"
+    ],
     "image": "https://images.unsplash.com/photo-1606117331085-5760e3b58520?w=800&q=80",
-    "description": "Three-ounce canister stove that boils a liter in 3.5 minutes."
+    "description": "Three-ounce canister stove that boils a liter in 3.5 minutes.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "msr-pocket-rocket-2-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 5
+      }
+    ]
   },
   {
     "id": "big-agnes-copper-spur-hv-ul2",
@@ -379,9 +2187,21 @@
     "category": "gear",
     "slot": "tent",
     "variant": "shelter-tent",
-    "tags": ["backpack", "multiday"],
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
     "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
-    "description": "Two-person ultralight tent with steep walls and double doors."
+    "description": "Two-person ultralight tent with steep walls and double doors.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "big-agnes-copper-spur-hv-ul2-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 0
+      }
+    ]
   },
   {
     "id": "western-mountaineering-versalite",
@@ -391,9 +2211,22 @@
     "category": "gear",
     "slot": "sleeping-bag",
     "variant": "shelter-sleepingbag",
-    "tags": ["backpack", "multiday", "cold"],
+    "tags": [
+      "backpack",
+      "multiday",
+      "cold"
+    ],
     "image": "https://images.unsplash.com/photo-1517824806704-9040b037703b?w=800&q=80",
-    "description": "850-fill goose down. 2 lb 1 oz of pure warmth-to-weight ratio."
+    "description": "850-fill goose down. 2 lb 1 oz of pure warmth-to-weight ratio.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "western-mountaineering-versalite-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "therm-a-rest-neoair-xlite",
@@ -403,9 +2236,21 @@
     "category": "gear",
     "slot": "sleeping-pad",
     "variant": "shelter-pad",
-    "tags": ["backpack", "multiday"],
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
     "image": "https://images.unsplash.com/photo-1568772015024-3a55b0b3c66f?w=800&q=80",
-    "description": "R-value 4.5 at 13 oz. The lightest comfortable pad on the market."
+    "description": "R-value 4.5 at 13 oz. The lightest comfortable pad on the market.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "therm-a-rest-neoair-xlite-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 3
+      }
+    ]
   },
   {
     "id": "outdoor-research-revolution-glove",
@@ -415,9 +2260,23 @@
     "category": "clothing",
     "slot": "gloves",
     "variant": "accessory-gloves",
-    "tags": ["snow", "cold", "winter", "hike"],
+    "tags": [
+      "snow",
+      "cold",
+      "winter",
+      "hike"
+    ],
     "image": "https://images.unsplash.com/photo-1542327897-86a4d2efb6ff?w=800&q=80",
-    "description": "Goretex shell with removable PrimaLoft liner."
+    "description": "Goretex shell with removable PrimaLoft liner.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "outdoor-research-revolution-glove-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 8
+      }
+    ]
   },
   {
     "id": "smith-lowdown-sunglasses",
@@ -427,9 +2286,25 @@
     "category": "clothing",
     "slot": "sunglasses",
     "variant": "accessory-sunglasses",
-    "tags": ["hike", "paddle", "summer", "hot", "travel", "altitude"],
+    "tags": [
+      "hike",
+      "paddle",
+      "summer",
+      "hot",
+      "travel",
+      "altitude"
+    ],
     "image": "https://images.unsplash.com/photo-1556306535-0f09a537f0a3?w=800&q=80",
-    "description": "ChromaPop polarized lenses. The pair you'll keep on a leash."
+    "description": "ChromaPop polarized lenses. The pair you'll keep on a leash.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "smith-lowdown-sunglasses-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 7
+      }
+    ]
   },
   {
     "id": "patagonia-snow-pant",
@@ -439,9 +2314,100 @@
     "category": "outerwear",
     "slot": "snow-pants",
     "variant": "pants-snow",
-    "tags": ["snow", "cold", "winter"],
+    "tags": [
+      "snow",
+      "cold",
+      "winter"
+    ],
     "image": "https://images.unsplash.com/photo-1551524559-8af4e6624178?w=800&q=80",
-    "description": "Recycled-fabric snow pant with full inner-thigh vents."
+    "description": "Recycled-fabric snow pant with full inner-thigh vents.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "patagonia-snow-pant-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-snow-pant-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-snow-pant-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-snow-pant-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-snow-pant-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-snow-pant-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-snow-pant-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-snow-pant-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-snow-pant-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-snow-pant-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-snow-pant-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-snow-pant-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-snow-pant-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-snow-pant-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
   },
   {
     "id": "north-face-thermoball-eco-2",
@@ -451,9 +2417,90 @@
     "category": "outerwear",
     "slot": "insulation",
     "variant": "insulation-puffy",
-    "tags": ["hike", "snow", "cold", "winter", "fall"],
+    "tags": [
+      "hike",
+      "snow",
+      "cold",
+      "winter",
+      "fall"
+    ],
     "image": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=800&q=80",
-    "description": "Synthetic puffy that performs when wet. 100% recycled face fabric."
+    "description": "Synthetic puffy that performs when wet. 100% recycled face fabric.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "north-face-thermoball-eco-2-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "north-face-thermoball-eco-2-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
   },
   {
     "id": "yeti-rambler-bottle",
@@ -463,9 +2510,23 @@
     "category": "gear",
     "slot": "hydration",
     "variant": "accessory-bottle",
-    "tags": ["hike", "paddle", "travel", "summer"],
+    "tags": [
+      "hike",
+      "paddle",
+      "travel",
+      "summer"
+    ],
     "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&q=80",
-    "description": "Doubles as the only water bottle you need."
+    "description": "Doubles as the only water bottle you need.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "yeti-rambler-bottle-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
   },
   {
     "id": "hydroflask-trail-32",
@@ -475,8 +2536,21 @@
     "category": "gear",
     "slot": "hydration",
     "variant": "accessory-bottle",
-    "tags": ["hike", "paddle", "travel"],
+    "tags": [
+      "hike",
+      "paddle",
+      "travel"
+    ],
     "image": "https://images.unsplash.com/photo-1610824352934-c10d87b700cc?w=800&q=80",
-    "description": "25% lighter than the standard. Stays cold for 24 hours."
+    "description": "25% lighter than the standard. Stays cold for 24 hours.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "hydroflask-trail-32-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
   }
 ]

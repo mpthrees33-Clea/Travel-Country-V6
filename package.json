@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start -p 3030",
     "lint": "next lint",
-    "scrape": "tsx scripts/scrape-tc.ts"
+    "scrape": "tsx scripts/scrape-tc.ts",
+    "variants": "tsx scripts/generate-variants.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0",
