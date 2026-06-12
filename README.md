@@ -36,12 +36,20 @@ scripts/scrape-tc.ts# Stub scraper (cheerio + fetch); run when you want to expan
 
 `/plan-trip` is the centerpiece. Flow:
 
-1. User types a freeform trip description ("a week backpacking the Smokies in late October") **or** picks chips (activity, season, duration, conditions).
-2. `POST /api/plan-trip` parses the freeform input with Claude (or keyword fallback) into structured `TripParams`.
-3. UI overrides win → handed to `matchLoadout()` in `lib/recommender.ts`.
-4. Recommender resolves gear slots via `data/gear-rules.json` (base slots + modifiers like `cold`, `multiday`, `wet`).
-5. Each slot gets ranked products from `data/products.json`.
-6. Avatar swaps its layers (boots, pants, jacket, shell, pack, hat, accessories) with a soft cross-fade.
+1. User enters a destination + trip dates, types a freeform description ("a week backpacking the Smokies in late October"), **or** picks chips (activity, season, duration, conditions). A collapsible "Your fit & sizes" panel saves fit, sizes, and avatar figure to localStorage — no account needed.
+2. `POST /api/plan-trip` parses the freeform input with Claude (or keyword fallback) into structured `TripParams`, then fetches weather from Open-Meteo (real forecast within 16 days; last year's archive as "typical conditions" beyond that). Weather adds conditions like `cold`/`wet`/`hot` — explicit user chips always win.
+3. Merged params + shopper profile → `matchLoadout()` in `lib/recommender.ts`.
+4. Recommender resolves gear slots via `data/gear-rules.json` (base slots + modifiers like `cold`, `multiday`, `wet`), then ranks products by tag overlap with a soft bonus for items in stock in the shopper's size (never a hard filter).
+5. The interactive **gear sheet** groups results into Wear it / Pack it / From your closet, with availability badges, per-item size pickers, swap-in alternatives, an "I have this" toggle (persists to a localStorage closet), a needed-vs-owned price total, print view, and a cart stub (`tc.cart.v1`).
+6. Avatar swaps its layers (boots, pants, jacket, shell, pack, hat, accessories) with a soft cross-fade; swaps on the gear sheet update it live. Two base figures (A/B) come from the profile.
+
+### Mock inventory
+
+`data/products.json` carries Shopify-variant-shaped `variants` (sku / size / fit / inventoryQuantity), generated deterministically by `npm run variants` (`scripts/generate-variants.ts`) — the seam a real Shopify/POS sync would replace.
+
+### Weather without network
+
+`TC_WEATHER_FIXTURES=1 npm run dev` serves canned weather from `data/weather-fixtures.json` (Smokies, Florida Keys, Aspen, Red Rock) for offline dev and deterministic demos. Live mode needs outbound access to `*.open-meteo.com`; any failure quietly falls back to season-from-date logic.
 
 ## Adding an Anthropic API key (optional)
 
