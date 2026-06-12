@@ -1,8 +1,10 @@
 import { NextResponse } from "next/server";
 import Anthropic from "@anthropic-ai/sdk";
 import { SYSTEM_PROMPT, userPromptFor } from "@/lib/prompts/plan-trip";
+import { NOTE_SYSTEM_PROMPT, notePromptFor } from "@/lib/prompts/outfitter-note";
 import { fallbackParse } from "@/lib/fallback-parser";
-import { TripParams, Activity } from "@/lib/trip-schema";
+import { getTripWeather, seasonFromDate } from "@/lib/weather";
+import { TripParams, Activity, TripWeather } from "@/lib/trip-schema";
 
 export const runtime = "nodejs";
 
@@ -39,6 +41,28 @@ async function parseWithClaude(freeform: string): Promise<Partial<TripParams> | 
   }
 }
 
+async function outfitterNote(
+  params: Partial<TripParams>,
+  weather: TripWeather | null
+): Promise<string | null> {
+  const apiKey = process.env.ANTHROPIC_API_KEY;
+  if (!apiKey) return null;
+  try {
+    const client = new Anthropic({ apiKey });
+    const res = await client.messages.create({
+      model: MODEL,
+      max_tokens: 150,
+      system: NOTE_SYSTEM_PROMPT,
+      messages: [{ role: "user", content: notePromptFor(params as TripParams, weather) }]
+    });
+    const block = res.content[0];
+    return block.type === "text" ? block.text.trim() : null;
+  } catch (e) {
+    console.error("Outfitter note failed:", e);
+    return null;
+  }
+}
+
 export async function POST(req: Request) {
   const body = await req.json().catch(() => ({}));
   const freeform: string = body.freeform ?? "";
@@ -50,20 +74,45 @@ export async function POST(req: Request) {
     if (!parsed) parsed = fallbackParse(freeform);
   }
 
-  // Compose: overrides from UI win.
+  // Compose: explicit UI inputs win over the parse.
   const merged: Partial<TripParams> = {
     ...(parsed ?? {}),
     ...overrides,
     conditions: dedupe([...(parsed?.conditions ?? []), ...(overrides.conditions ?? [])])
   };
 
+  // Weather: adds conditions and fills season, but never overrides a user chip.
+  let weather: TripWeather | null = null;
+  let weatherStatus: "forecast" | "climate" | "unavailable" | "skipped" = "skipped";
+  if (merged.destination && merged.dates?.start) {
+    weather = await getTripWeather(merged.destination, merged.dates);
+    if (weather) {
+      weatherStatus = weather.kind;
+      merged.conditions = dedupe([
+        ...(merged.conditions ?? []),
+        ...weather.summary.derivedConditions
+      ]);
+      if (!overrides.season) merged.season = weather.summary.derivedSeason;
+    } else {
+      weatherStatus = "unavailable";
+    }
+  }
+  if (!merged.season && merged.dates?.start) {
+    merged.season = seasonFromDate(merged.dates.start);
+  }
+
   if (!merged.activity) {
     merged.activity = "hike-backpack" as Activity;
   }
   if (freeform) merged.freeform = freeform;
 
+  const note = (await outfitterNote(merged, weather)) ?? weather?.summary.text ?? "";
+
   return NextResponse.json({
     params: merged,
+    weather,
+    note,
+    weatherStatus,
     source: parsed && process.env.ANTHROPIC_API_KEY ? "ai" : freeform ? "fallback" : "filters"
   });
 }

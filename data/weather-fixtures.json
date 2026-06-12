@@ -1,0 +1,47 @@
+[
+  {
+    "match": ["smoky", "smokies", "gatlinburg"],
+    "kind": "climate",
+    "location": { "name": "Gatlinburg", "admin1": "Tennessee", "lat": 35.71, "lon": -83.51 },
+    "days": [
+      { "date": "2026-10-19", "tMaxF": 58, "tMinF": 36, "precipIn": 0.0 },
+      { "date": "2026-10-20", "tMaxF": 55, "tMinF": 34, "precipIn": 0.3 },
+      { "date": "2026-10-21", "tMaxF": 52, "tMinF": 31, "precipIn": 0.5 },
+      { "date": "2026-10-22", "tMaxF": 57, "tMinF": 35, "precipIn": 0.0 },
+      { "date": "2026-10-23", "tMaxF": 60, "tMinF": 38, "precipIn": 0.0 }
+    ]
+  },
+  {
+    "match": ["keys", "key west", "islamorada", "marathon"],
+    "kind": "forecast",
+    "location": { "name": "Key West", "admin1": "Florida", "lat": 24.56, "lon": -81.78 },
+    "days": [
+      { "date": "2026-07-06", "tMaxF": 91, "tMinF": 81, "precipChance": 55, "precipIn": 0.4 },
+      { "date": "2026-07-07", "tMaxF": 92, "tMinF": 82, "precipChance": 40, "precipIn": 0.1 },
+      { "date": "2026-07-08", "tMaxF": 90, "tMinF": 80, "precipChance": 60, "precipIn": 0.6 },
+      { "date": "2026-07-09", "tMaxF": 91, "tMinF": 81, "precipChance": 30, "precipIn": 0.0 },
+      { "date": "2026-07-10", "tMaxF": 92, "tMinF": 82, "precipChance": 45, "precipIn": 0.2 }
+    ]
+  },
+  {
+    "match": ["aspen", "vail", "breckenridge"],
+    "kind": "climate",
+    "location": { "name": "Aspen", "admin1": "Colorado", "lat": 39.19, "lon": -106.82 },
+    "days": [
+      { "date": "2026-02-13", "tMaxF": 34, "tMinF": 12, "precipIn": 0.2 },
+      { "date": "2026-02-14", "tMaxF": 31, "tMinF": 9, "precipIn": 0.4 },
+      { "date": "2026-02-15", "tMaxF": 36, "tMinF": 14, "precipIn": 0.0 },
+      { "date": "2026-02-16", "tMaxF": 33, "tMinF": 11, "precipIn": 0.1 }
+    ]
+  },
+  {
+    "match": ["red rock", "las vegas", "vegas"],
+    "kind": "forecast",
+    "location": { "name": "Las Vegas", "admin1": "Nevada", "lat": 36.17, "lon": -115.14 },
+    "days": [
+      { "date": "2026-10-09", "tMaxF": 81, "tMinF": 57, "precipChance": 5, "precipIn": 0.0 },
+      { "date": "2026-10-10", "tMaxF": 79, "tMinF": 55, "precipChance": 5, "precipIn": 0.0 },
+      { "date": "2026-10-11", "tMaxF": 82, "tMinF": 58, "precipChance": 10, "precipIn": 0.0 }
+    ]
+  }
+]

@@ -37,12 +37,16 @@ const EXAMPLES = [
 
 export function PlanTripClient() {
   const [freeform, setFreeform] = useState("");
+  const [destination, setDestination] = useState("");
+  const [dateStart, setDateStart] = useState("");
+  const [dateEnd, setDateEnd] = useState("");
   const [activity, setActivity] = useState<Activity | null>(null);
   const [season, setSeason] = useState<Season | null>(null);
   const [duration, setDuration] = useState<Duration | null>(null);
   const [conditions, setConditions] = useState<Condition[]>([]);
   const [loadout, setLoadout] = useState<Loadout | null>(null);
   const [source, setSource] = useState<string>("");
+  const [weatherStatus, setWeatherStatus] = useState<string>("skipped");
   const [isPending, startTransition] = useTransition();
   const { profile, setProfile, hydrated } = useShopperProfile();
 
@@ -52,6 +56,8 @@ export function PlanTripClient() {
     if (season) overrides.season = season;
     if (duration) overrides.duration = duration;
     if (conditions.length) overrides.conditions = conditions;
+    if (destination.trim()) overrides.destination = destination.trim();
+    if (dateStart) overrides.dates = { start: dateStart, end: dateEnd || undefined };
 
     const res = await fetch("/api/plan-trip", {
       method: "POST",
@@ -60,8 +66,11 @@ export function PlanTripClient() {
     });
     const json = await res.json();
     setSource(json.source);
+    setWeatherStatus(json.weatherStatus ?? "skipped");
     startTransition(() => {
       const result = matchLoadout(json.params as TripParams, profile);
+      result.weather = json.weather ?? undefined;
+      result.note = json.note || undefined;
       setLoadout(result);
     });
   }
@@ -75,6 +84,7 @@ export function PlanTripClient() {
   function reset() {
     setLoadout(null);
     setSource("");
+    setWeatherStatus("skipped");
   }
 
   return (
@@ -93,6 +103,40 @@ export function PlanTripClient() {
       {!loadout && (
         <section className="container-page pb-20">
           <div className="bg-surface border border-rule p-6 md:p-10 max-w-4xl">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+              <label className="block">
+                <span className="eyebrow block mb-3">Where are you going?</span>
+                <input
+                  type="text"
+                  value={destination}
+                  onChange={(e) => setDestination(e.target.value)}
+                  placeholder="e.g. Smoky Mountains, Key West…"
+                  className="w-full bg-bg border border-rule p-4 font-sans text-base focus:outline-none focus:border-rust"
+                />
+              </label>
+              <div className="grid grid-cols-2 gap-4">
+                <label className="block">
+                  <span className="eyebrow block mb-3">From</span>
+                  <input
+                    type="date"
+                    value={dateStart}
+                    onChange={(e) => setDateStart(e.target.value)}
+                    className="w-full bg-bg border border-rule p-4 font-sans text-base focus:outline-none focus:border-rust"
+                  />
+                </label>
+                <label className="block">
+                  <span className="eyebrow block mb-3">To</span>
+                  <input
+                    type="date"
+                    value={dateEnd}
+                    min={dateStart || undefined}
+                    onChange={(e) => setDateEnd(e.target.value)}
+                    className="w-full bg-bg border border-rule p-4 font-sans text-base focus:outline-none focus:border-rust"
+                  />
+                </label>
+              </div>
+            </div>
+
             <label className="eyebrow block mb-3">Describe the trip</label>
             <textarea
               value={freeform}
@@ -184,13 +228,25 @@ export function PlanTripClient() {
                   ? `For ${loadout.query.destination}`
                   : `Your ${ACTIVITY_LABEL[loadout.query.activity]} kit`}
               </h2>
-              <p className="text-ink-muted mb-6">
+              <p className="text-ink-muted mb-2">
                 {loadout.query.season && SEASON_LABEL[loadout.query.season] + " · "}
                 {loadout.query.duration && DURATION_LABEL[loadout.query.duration]}
                 {loadout.query.conditions && loadout.query.conditions.length > 0
                   ? " · " + loadout.query.conditions.map((c) => CONDITION_LABEL[c]).join(", ")
                   : ""}
               </p>
+              {loadout.weather && (
+                <p className="text-sm text-ink-muted mb-2">{loadout.weather.summary.text}</p>
+              )}
+              {weatherStatus === "unavailable" && loadout.query.destination && (
+                <p className="text-[11px] text-ink-muted mb-2">
+                  Couldn&rsquo;t fetch weather for &ldquo;{loadout.query.destination}&rdquo; — using season defaults.
+                </p>
+              )}
+              {loadout.note && (
+                <p className="font-serif italic text-lg mb-6">&ldquo;{loadout.note}&rdquo;</p>
+              )}
+              <div className="mb-6" />
 
               <div className="bg-surface border border-rule p-6">
                 {loadout.slots.map((s) => (

@@ -7,7 +7,8 @@ OUTPUT FORMAT — return ONLY a JSON object, no prose:
   "season": "spring" | "summer" | "fall" | "winter",
   "duration": "day" | "weekend" | "3-5d" | "week+",
   "conditions": ["cold"|"wet"|"hot"|"altitude"|"water"],
-  "destination": "<short string>"
+  "destination": "<short string>",
+  "dates": { "start": "YYYY-MM-DD", "end": "YYYY-MM-DD" }
 }
 
 RULES:
@@ -16,9 +17,11 @@ RULES:
 - If the customer mentions a month, infer the Northern-Hemisphere season.
 - If the duration is unclear, default to "weekend".
 - "destination" is a short phrase like "Smoky Mountains" or "Florida Keys" — empty string if unclear.
+- "dates": include ONLY when the customer gives concrete or relative dates ("next weekend", "March 3–8"). Resolve relative phrases against today's date (provided in the user message); always use future dates. Omit if unclear.
 - If you cannot infer any field, omit it (do not invent).
 - Return JSON only. No code fences. No explanation.`;
 
 export function userPromptFor(freeform: string): string {
-  return `Customer says: """${freeform.slice(0, 800)}"""`;
+  const today = new Date().toISOString().slice(0, 10);
+  return `Today's date: ${today}\nCustomer says: """${freeform.slice(0, 800)}"""`;
 }
