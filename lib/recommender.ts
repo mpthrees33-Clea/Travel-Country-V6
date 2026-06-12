@@ -1,5 +1,6 @@
 import rules from "@/data/gear-rules.json";
 import { CATALOG } from "./catalog";
+import { availability } from "./inventory";
 import {
   Activity,
   Condition,
@@ -9,6 +10,7 @@ import {
   Product,
   SLOT_LABELS,
   Season,
+  ShopperProfile,
   TripParams
 } from "./trip-schema";
 
@@ -35,7 +37,24 @@ function modifiersFor(params: TripParams): string[] {
   return [...out];
 }
 
-function rankProducts(slot: GearSlot, params: TripParams): Product[] {
+// Sizing is a soft preference: tag relevance dominates, availability breaks
+// ties and demotes dead stock. Never hard-filters — many slots are thin.
+function availabilityBonus(product: Product, profile?: ShopperProfile): number {
+  switch (availability(product, profile).status) {
+    case "in-your-size":
+      return 5;
+    case "one-size":
+      return 3;
+    case "fit-available":
+      return 2;
+    case "limited":
+      return 0;
+    case "out-of-stock":
+      return -2;
+  }
+}
+
+function rankProducts(slot: GearSlot, params: TripParams, profile?: ShopperProfile): Product[] {
   const activityTag = params.activity === "hike-backpack" ? ["hike", "backpack"] :
                       params.activity === "climb" ? ["climb"] :
                       params.activity === "paddle" ? ["paddle"] :
@@ -47,14 +66,15 @@ function rankProducts(slot: GearSlot, params: TripParams): Product[] {
   return CATALOG
     .filter((p) => p.slot === slot)
     .map((p) => {
-      const score = allTags.filter((t) => p.tags.includes(t)).length;
+      const tagOverlap = allTags.filter((t) => p.tags.includes(t)).length;
+      const score = tagOverlap * 10 + availabilityBonus(p, profile);
       return { p, score };
     })
     .sort((a, b) => b.score - a.score)
     .map((s) => s.p);
 }
 
-export function matchLoadout(params: TripParams): Loadout {
+export function matchLoadout(params: TripParams, profile?: ShopperProfile): Loadout {
   const rule = RULES[params.activity];
   if (!rule) {
     throw new Error(`No rule for activity ${params.activity}`);
@@ -73,12 +93,12 @@ export function matchLoadout(params: TripParams): Loadout {
   return {
     query: params,
     slots: unique.map((slot) => {
-      const ranked = rankProducts(slot, params);
+      const ranked = rankProducts(slot, params, profile);
       return {
         slot,
         label: SLOT_LABELS[slot],
         primary: ranked[0] ?? null,
-        alternatives: ranked.slice(1, 4)
+        alternatives: ranked.slice(1, 5)
       };
     })
   };

@@ -1,8 +1,11 @@
 "use client";
 import { useState, useTransition } from "react";
 import { Avatar } from "@/components/Avatar/Avatar";
+import { ProfilePanel } from "@/components/TripPlanner/ProfilePanel";
+import { Chip, Group } from "@/snippets/Chip";
 import { GearChecklistItem } from "@/snippets/GearChecklistItem";
 import { ProductCard } from "@/snippets/ProductCard";
+import { useShopperProfile } from "@/lib/local-store";
 import {
   Activity,
   Condition,
@@ -41,6 +44,7 @@ export function PlanTripClient() {
   const [loadout, setLoadout] = useState<Loadout | null>(null);
   const [source, setSource] = useState<string>("");
   const [isPending, startTransition] = useTransition();
+  const { profile, setProfile, hydrated } = useShopperProfile();
 
   async function submit() {
     const overrides: Partial<TripParams> = {};
@@ -57,7 +61,7 @@ export function PlanTripClient() {
     const json = await res.json();
     setSource(json.source);
     startTransition(() => {
-      const result = matchLoadout(json.params as TripParams);
+      const result = matchLoadout(json.params as TripParams, profile);
       setLoadout(result);
     });
   }
@@ -148,6 +152,8 @@ export function PlanTripClient() {
               </Group>
             </div>
 
+            <ProfilePanel profile={profile} setProfile={setProfile} hydrated={hydrated} />
+
             <button onClick={submit} className="btn btn-primary mt-8 px-8 py-4 text-sm" disabled={isPending}>
               {isPending ? "Picking gear…" : "Dress me for it →"}
             </button>
@@ -217,38 +223,5 @@ export function PlanTripClient() {
         </section>
       )}
     </div>
-  );
-}
-
-function Group({ label, children }: { label: string; children: React.ReactNode }) {
-  return (
-    <div className="mb-5">
-      <p className="eyebrow mb-2">{label}</p>
-      <div className="flex flex-wrap gap-2">{children}</div>
-    </div>
-  );
-}
-
-function Chip({
-  active,
-  onClick,
-  children
-}: {
-  active: boolean;
-  onClick: () => void;
-  children: React.ReactNode;
-}) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className={`px-4 py-2 text-[12px] uppercase tracking-wider border transition-colors ${
-        active
-          ? "bg-ink text-bg border-ink"
-          : "bg-bg text-ink border-rule hover:border-ink"
-      }`}
-    >
-      {children}
-    </button>
   );
 }
