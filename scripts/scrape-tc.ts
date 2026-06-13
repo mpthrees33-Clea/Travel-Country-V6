@@ -23,10 +23,11 @@ async function fetchSitemap() {
   if (!res.ok) throw new Error(`sitemap fetch failed: ${res.status}`);
   const xml = await res.text();
   const $ = cheerio.load(xml, { xmlMode: true });
+  // Real product URLs look like /shop/{brand}/{product-slug}.html
   return $("loc")
     .map((_, el) => $(el).text())
     .get()
-    .filter((u) => u.includes("/product/") || u.includes("/p/"));
+    .filter((u) => /\/shop\/[^/]+\/[^/]+\.html$/.test(u));
 }
 
 async function fetchProduct(url: string) {

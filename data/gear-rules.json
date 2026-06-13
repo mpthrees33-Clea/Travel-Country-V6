@@ -4,6 +4,7 @@
     "pose": "standing",
     "baseSlots": [
       "boots",
+      "socks",
       "pack",
       "pants",
       "baselayer",
@@ -27,6 +28,7 @@
     "pose": "standing",
     "baseSlots": [
       "climbing-shoes",
+      "socks",
       "harness",
       "helmet-climbing",
       "chalk-bag",
@@ -58,8 +60,8 @@
     "modifiers": {
       "cold":     { "add": ["baselayer", "shell"] },
       "wet":      { "promote": ["pfd"], "add": [] },
-      "hot":      { "remove": [] },
-      "summer":   { "remove": [] },
+      "hot":      { "add": ["baselayer"] },
+      "summer":   { "add": ["baselayer"] },
       "multiday": { "add": ["pack"] }
     }
   },
@@ -68,6 +70,7 @@
     "pose": "skis",
     "baseSlots": [
       "boots",
+      "socks",
       "snow-pants",
       "baselayer",
       "midlayer",

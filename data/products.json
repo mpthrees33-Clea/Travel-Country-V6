@@ -2552,5 +2552,6143 @@
         "inventoryQuantity": 4
       }
     ]
+  },
+  {
+    "id": "kuhl-aktivator-fleece-jacket-mens",
+    "name": "Aktivator Fleece Full Zip Jacket Men's",
+    "brand": "Kuhl",
+    "price": 168.95,
+    "category": "outerwear",
+    "slot": "midlayer",
+    "variant": "midlayer-fleece",
+    "tags": [
+      "hike",
+      "travel",
+      "fall",
+      "winter",
+      "cold"
+    ],
+    "image": "https://images.unsplash.com/photo-1611464908623-07f19927264e?w=800&q=80",
+    "description": "Performance stretch fleece with a tailored fit. Cool-weather everyday layer.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "kuhl-aktivator-fleece-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "kuhl-aktivator-fleece-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "kuhl-aktivator-fleece-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "kuhl-aktivator-fleece-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-aktivator-fleece-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "kuhl-aktivator-fleece-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "kuhl-joyrydr-shirt-jacket-mens",
+    "name": "Joyrydr Shirt Jacket Men's",
+    "brand": "Kuhl",
+    "price": 118.99,
+    "category": "outerwear",
+    "slot": "midlayer",
+    "variant": "midlayer-fleece",
+    "tags": [
+      "travel",
+      "fall",
+      "cold"
+    ],
+    "image": "https://images.unsplash.com/photo-1611464908623-07f19927264e?w=800&q=80",
+    "description": "Rugged shirt-jacket hybrid for campfire nights and cool mornings.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "kuhl-joyrydr-shirt-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "kuhl-joyrydr-shirt-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "kuhl-joyrydr-shirt-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "kuhl-joyrydr-shirt-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "kuhl-joyrydr-shirt-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "kuhl-joyrydr-shirt-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "kuhl-the-one-jacket-mens",
+    "name": "The One Jacket Men's",
+    "brand": "Kuhl",
+    "price": 158.95,
+    "category": "outerwear",
+    "slot": "insulation",
+    "variant": "insulation-puffy",
+    "tags": [
+      "hike",
+      "travel",
+      "cold",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
+    "description": "Lightly insulated, highly breathable do-everything jacket.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "kuhl-the-one-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "kuhl-the-one-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "kuhl-the-one-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "kuhl-the-one-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "kuhl-the-one-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-the-one-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "llbean-beans-down-jacket-mens",
+    "name": "Bean's Down Jacket Men's",
+    "brand": "L.L.Bean",
+    "price": 229,
+    "category": "outerwear",
+    "slot": "insulation",
+    "variant": "insulation-puffy",
+    "tags": [
+      "hike",
+      "travel",
+      "cold",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
+    "description": "Light, warm and weather resistant 650-fill down for daily adventures.",
+    "url": "https://www.travelcountry.com/shop/llbean/beans-down-jacket-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "llbean-beans-down-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "llbean-beans-down-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "llbean-beans-down-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "llbean-beans-down-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "llbean-beans-down-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "llbean-beans-down-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "llbean-performance-fleece-lined-windbreaker-mens",
+    "name": "Bean's Performance Fleece-Lined Windbreaker Men's",
+    "brand": "L.L.Bean",
+    "price": 119.95,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-light",
+    "tags": [
+      "hike",
+      "travel",
+      "spring",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "description": "Wind-blocking shell with a cozy fleece lining for shoulder seasons.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "llbean-performance-fleece-lined-windbreaker-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "llbean-performance-fleece-lined-windbreaker-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "llbean-performance-fleece-lined-windbreaker-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "llbean-performance-fleece-lined-windbreaker-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "llbean-performance-fleece-lined-windbreaker-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "llbean-performance-fleece-lined-windbreaker-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "north-face-carto-triclimate-jacket-mens",
+    "name": "Carto Triclimate Jacket Men's",
+    "brand": "The North Face",
+    "price": 280,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-hooded",
+    "tags": [
+      "hike",
+      "travel",
+      "cold",
+      "wet",
+      "winter",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&q=80",
+    "description": "Three-in-one jacket: waterproof shell plus zip-in insulated liner.",
+    "url": "https://www.travelcountry.com/shop/north-face/carto-triclimate-jacket-mens-sale.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "north-face-carto-triclimate-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "north-face-carto-triclimate-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "north-face-carto-triclimate-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "north-face-carto-triclimate-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "north-face-carto-triclimate-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "north-face-carto-triclimate-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "north-face-junction-insulated-jacket-mens",
+    "name": "Junction Insulated Jacket Men's",
+    "brand": "The North Face",
+    "price": 160,
+    "category": "outerwear",
+    "slot": "insulation",
+    "variant": "insulation-puffy",
+    "tags": [
+      "hike",
+      "travel",
+      "cold",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
+    "description": "70% recycled insulation with a water-repellent finish.",
+    "url": "https://www.travelcountry.com/shop/north-face/junction-insulated-jacket-mens-sale.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "north-face-junction-insulated-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "north-face-junction-insulated-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "north-face-junction-insulated-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "north-face-junction-insulated-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "north-face-junction-insulated-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "north-face-junction-insulated-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "north-face-parkview-fleece-jacket-mens",
+    "name": "Parkview Fleece Jacket Men's",
+    "brand": "The North Face",
+    "price": 120,
+    "category": "outerwear",
+    "slot": "midlayer",
+    "variant": "midlayer-fleece",
+    "tags": [
+      "hike",
+      "travel",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1611464908623-07f19927264e?w=800&q=80",
+    "description": "Classic full-zip fleece for trail or town.",
+    "url": "https://www.travelcountry.com/shop/north-face/parkview-fleece-jacket-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "north-face-parkview-fleece-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "north-face-parkview-fleece-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "north-face-parkview-fleece-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "north-face-parkview-fleece-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "north-face-parkview-fleece-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "north-face-parkview-fleece-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "north-face-front-range-fleece-jacket-mens",
+    "name": "Front Range Fleece Jacket Men's",
+    "brand": "The North Face",
+    "price": 130,
+    "category": "outerwear",
+    "slot": "midlayer",
+    "variant": "midlayer-fleece",
+    "tags": [
+      "hike",
+      "fall",
+      "winter",
+      "cold"
+    ],
+    "image": "https://images.unsplash.com/photo-1611464908623-07f19927264e?w=800&q=80",
+    "description": "Midweight grid fleece that breathes on the move.",
+    "url": "https://www.travelcountry.com/shop/north-face/front-range-fleece-jacket-mens-sale.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "north-face-front-range-fleece-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "north-face-front-range-fleece-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "north-face-front-range-fleece-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "north-face-front-range-fleece-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "north-face-front-range-fleece-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "north-face-front-range-fleece-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "arcteryx-theta-sl-jacket-mens",
+    "name": "Theta SL Jacket Men's",
+    "brand": "Arc'teryx",
+    "price": 450,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-technical",
+    "tags": [
+      "hike",
+      "climb",
+      "wet",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
+    "description": "Longer-cut Gore-Tex storm shell for full-coverage protection.",
+    "url": "https://www.travelcountry.com/shop/arcteryx/theta-sl-jacket-mens-sale.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "arcteryx-theta-sl-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-theta-sl-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "arcteryx-theta-sl-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-theta-sl-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-theta-sl-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "arcteryx-theta-sl-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "arcteryx-beta-ar-jacket-mens",
+    "name": "Beta AR Jacket Men's",
+    "brand": "Arc'teryx",
+    "price": 650,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-technical",
+    "tags": [
+      "hike",
+      "climb",
+      "snow",
+      "wet",
+      "winter",
+      "altitude"
+    ],
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
+    "description": "All-round Gore-Tex Pro hardshell — the alpine benchmark.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "arcteryx-beta-ar-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-beta-ar-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-beta-ar-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "arcteryx-beta-ar-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-beta-ar-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "arcteryx-beta-ar-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "arcteryx-beta-jacket-mens",
+    "name": "Beta Jacket Men's",
+    "brand": "Arc'teryx",
+    "price": 400,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-technical",
+    "tags": [
+      "hike",
+      "climb",
+      "wet",
+      "spring",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
+    "description": "Lighter everyday Gore-Tex shell with ePE membrane.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "arcteryx-beta-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-beta-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-beta-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "arcteryx-beta-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "arcteryx-beta-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "arcteryx-beta-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "arcteryx-beta-sl-jacket-mens",
+    "name": "Beta SL Jacket Men's",
+    "brand": "Arc'teryx",
+    "price": 500,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-technical",
+    "tags": [
+      "hike",
+      "climb",
+      "wet",
+      "spring",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
+    "description": "Superlight packable Gore-Tex for fast-and-light missions.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "arcteryx-beta-sl-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-beta-sl-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-beta-sl-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-beta-sl-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "arcteryx-beta-sl-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "arcteryx-beta-sl-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "arcteryx-gamma-mx-hoody-mens",
+    "name": "Gamma MX Hoody Men's",
+    "brand": "Arc'teryx",
+    "price": 400,
+    "category": "outerwear",
+    "slot": "midlayer",
+    "variant": "midlayer-fleece",
+    "tags": [
+      "climb",
+      "hike",
+      "cold",
+      "winter",
+      "altitude"
+    ],
+    "image": "https://images.unsplash.com/photo-1611464908623-07f19927264e?w=800&q=80",
+    "description": "Wind- and weather-resistant softshell hoody for cold alpine days.",
+    "url": "https://www.travelcountry.com/shop/arcteryx/gamma-mx-hoody-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "arcteryx-gamma-mx-hoody-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-gamma-mx-hoody-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "arcteryx-gamma-mx-hoody-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "arcteryx-gamma-mx-hoody-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "arcteryx-gamma-mx-hoody-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "arcteryx-gamma-mx-hoody-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "arcteryx-gamma-lightweight-jacket-mens",
+    "name": "Gamma Lightweight Jacket Men's",
+    "brand": "Arc'teryx",
+    "price": 240,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-light",
+    "tags": [
+      "hike",
+      "climb",
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "description": "Stretchy, air-permeable softshell that shrugs off wind.",
+    "url": "https://www.travelcountry.com/shop/arcteryx/gamma-lightweight-jacket-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "arcteryx-gamma-lightweight-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "arcteryx-gamma-lightweight-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "arcteryx-gamma-lightweight-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "arcteryx-gamma-lightweight-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-gamma-lightweight-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "arcteryx-gamma-lightweight-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "arcteryx-atom-sl-hoody-mens",
+    "name": "Atom SL Hoody Men's",
+    "brand": "Arc'teryx",
+    "price": 259,
+    "category": "outerwear",
+    "slot": "insulation",
+    "variant": "insulation-puffy",
+    "tags": [
+      "hike",
+      "climb",
+      "cold",
+      "spring",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
+    "description": "Superlight Coreloft insulation with breathable side panels.",
+    "url": "https://www.travelcountry.com/shop/arcteryx/atom-sl-hoody-mens-sale.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "arcteryx-atom-sl-hoody-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-atom-sl-hoody-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-atom-sl-hoody-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "arcteryx-atom-sl-hoody-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-atom-sl-hoody-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "arcteryx-atom-sl-hoody-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "mountain-hardwear-mixaction-jacket-mens",
+    "name": "Mixaction Jacket Men's",
+    "brand": "Mountain Hardwear",
+    "price": 200,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-hooded",
+    "tags": [
+      "hike",
+      "wet",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&q=80",
+    "description": "Weather-blocking mixed-media jacket for damp, cold days.",
+    "url": "https://www.travelcountry.com/shop/mountain-hardwear/mixaction-jacket-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "mountain-hardwear-mixaction-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "mountain-hardwear-mixaction-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "mountain-hardwear-mixaction-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "mountain-hardwear-mixaction-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "mountain-hardwear-mixaction-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "mountain-hardwear-mixaction-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "marmot-gore-tex-minimalist-jacket-womens",
+    "name": "GORE-TEX Minimalist Jacket Women's",
+    "brand": "Marmot",
+    "price": 219.95,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-hooded",
+    "tags": [
+      "hike",
+      "travel",
+      "wet",
+      "spring",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&q=80",
+    "description": "Paclite Gore-Tex rain shell — light, packable, dependable.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "marmot-gore-tex-minimalist-jacket-womens-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "marmot-gore-tex-minimalist-jacket-womens-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "marmot-gore-tex-minimalist-jacket-womens-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "marmot-gore-tex-minimalist-jacket-womens-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "marmot-gore-tex-minimalist-jacket-womens-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "marmot-gore-tex-minimalist-jacket-womens-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      }
+    ]
+  },
+  {
+    "id": "marmot-lightray-jacket-womens",
+    "name": "Lightray Jacket Women's",
+    "brand": "Marmot",
+    "price": 279.99,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-technical",
+    "tags": [
+      "snow",
+      "cold",
+      "wet",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80",
+    "description": "Gore-Tex ski shell with pit zips and a powder-ready fit.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "marmot-lightray-jacket-womens-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "marmot-lightray-jacket-womens-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "marmot-lightray-jacket-womens-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "marmot-lightray-jacket-womens-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "marmot-lightray-jacket-womens-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "marmot-lightray-jacket-womens-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "marmot-rincon-jacket-womens",
+    "name": "Rincon Jacket Women's",
+    "brand": "Marmot",
+    "price": 120,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-light",
+    "tags": [
+      "hike",
+      "travel",
+      "spring",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "description": "Light, packable wind and drizzle protection.",
+    "url": "https://www.travelcountry.com/shop/marmot/rincon-jacket-womens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "marmot-rincon-jacket-womens-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "marmot-rincon-jacket-womens-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "marmot-rincon-jacket-womens-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "marmot-rincon-jacket-womens-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "marmot-rincon-jacket-womens-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "marmot-rincon-jacket-womens-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      }
+    ]
+  },
+  {
+    "id": "marmot-speedri-jacket-womens",
+    "name": "Speedri Jacket Women's",
+    "brand": "Marmot",
+    "price": 160,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-hooded",
+    "tags": [
+      "hike",
+      "wet",
+      "spring",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&q=80",
+    "description": "Fast-drying waterproof shell for variable forecasts.",
+    "url": "https://www.travelcountry.com/shop/marmot/speedri-jacket-womens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "marmot-speedri-jacket-womens-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "marmot-speedri-jacket-womens-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "marmot-speedri-jacket-womens-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "marmot-speedri-jacket-womens-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "marmot-speedri-jacket-womens-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "marmot-speedri-jacket-womens-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "patagonia-torrentshell-3l-jacket-womens",
+    "name": "Torrentshell 3L Jacket Women's",
+    "brand": "Patagonia",
+    "price": 179,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-hooded",
+    "tags": [
+      "hike",
+      "backpack",
+      "travel",
+      "wet",
+      "spring",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&q=80",
+    "description": "Three-layer H2No rain shell in 100% recycled nylon ripstop.",
+    "url": "https://www.travelcountry.com/shop/patagonia/torrentshell-3l-jacket-womens-sale.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "patagonia-torrentshell-3l-jacket-womens-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "patagonia-nano-puff-hoody-womens",
+    "name": "Nano Puff Hoody Women's",
+    "brand": "Patagonia",
+    "price": 289,
+    "category": "outerwear",
+    "slot": "insulation",
+    "variant": "insulation-puffy",
+    "tags": [
+      "hike",
+      "backpack",
+      "cold",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
+    "description": "PrimaLoft Gold hoody — warm when wet, packs tiny.",
+    "url": "https://www.travelcountry.com/shop/patagonia/nano-puff-hoody-womens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-nano-puff-hoody-womens-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-nano-puff-hoody-womens-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-nano-puff-hoody-womens-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "patagonia-nano-puff-hoody-womens-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-nano-puff-hoody-womens-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-nano-puff-hoody-womens-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "patagonia-nano-puff-jacket-womens",
+    "name": "Nano Puff Jacket Women's",
+    "brand": "Patagonia",
+    "price": 229,
+    "category": "outerwear",
+    "slot": "insulation",
+    "variant": "insulation-puffy",
+    "tags": [
+      "hike",
+      "backpack",
+      "cold",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
+    "description": "The classic synthetic puffy, women's fit.",
+    "url": "https://www.travelcountry.com/shop/patagonia/nano-puff-jacket-womens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-nano-puff-jacket-womens-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "patagonia-nano-puff-vest-mens",
+    "name": "Nano Puff Vest Men's",
+    "brand": "Patagonia",
+    "price": 189,
+    "category": "outerwear",
+    "slot": "insulation",
+    "variant": "insulation-vest",
+    "tags": [
+      "hike",
+      "travel",
+      "cold",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
+    "description": "Core warmth without the bulk — layers under anything.",
+    "url": "https://www.travelcountry.com/shop/patagonia/nano-puff-vest-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-nano-puff-vest-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-nano-puff-vest-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-nano-puff-vest-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-nano-puff-vest-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-nano-puff-vest-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-nano-puff-vest-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "patagonia-down-sweater-mens",
+    "name": "Down Sweater Men's",
+    "brand": "Patagonia",
+    "price": 279,
+    "category": "outerwear",
+    "slot": "insulation",
+    "variant": "insulation-puffy",
+    "tags": [
+      "hike",
+      "travel",
+      "cold",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
+    "description": "800-fill recycled down. Maximum warmth, minimum weight.",
+    "url": "https://www.travelcountry.com/shop/patagonia/down-sweater-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-down-sweater-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-down-sweater-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-down-sweater-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-down-sweater-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-down-sweater-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-down-sweater-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "patagonia-down-sweater-vest-womens",
+    "name": "Down Sweater Vest Women's",
+    "brand": "Patagonia",
+    "price": 229,
+    "category": "outerwear",
+    "slot": "insulation",
+    "variant": "insulation-vest",
+    "tags": [
+      "hike",
+      "travel",
+      "cold",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=800&q=80",
+    "description": "800-fill down vest for crisp mornings.",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-down-sweater-vest-womens-womens-xs",
+        "size": "XS",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "patagonia-down-sweater-vest-womens-womens-s",
+        "size": "S",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-down-sweater-vest-womens-womens-m",
+        "size": "M",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-down-sweater-vest-womens-womens-l",
+        "size": "L",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-down-sweater-vest-womens-womens-xl",
+        "size": "XL",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-down-sweater-vest-womens-womens-xxl",
+        "size": "XXL",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "patagonia-r1-air-fleece-jacket-mens",
+    "name": "R1 Air Fleece Jacket Men's",
+    "brand": "Patagonia",
+    "price": 179,
+    "category": "outerwear",
+    "slot": "midlayer",
+    "variant": "midlayer-fleece",
+    "tags": [
+      "hike",
+      "climb",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1611464908623-07f19927264e?w=800&q=80",
+    "description": "Lightweight, highly breathable, quick-drying technical fleece.",
+    "url": "https://www.travelcountry.com/shop/patagonia/r1-air-fleece-jacket-mens-sale.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "patagonia-r1-air-fleece-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-r1-air-fleece-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "patagonia-r1-air-fleece-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "patagonia-r1-air-fleece-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "patagonia-r1-air-fleece-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "patagonia-r1-air-fleece-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "columbia-roan-mountain-jacket-mens",
+    "name": "Roan Mountain Jacket Men's",
+    "brand": "Columbia",
+    "price": 90,
+    "category": "outerwear",
+    "slot": "shell",
+    "variant": "shell-hooded",
+    "tags": [
+      "hike",
+      "travel",
+      "wet",
+      "spring"
+    ],
+    "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800&q=80",
+    "description": "Affordable waterproof rain jacket for everyday storms.",
+    "url": "https://www.travelcountry.com/shop/columbia/roan-mountain-jacket-mens-sale.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "columbia-roan-mountain-jacket-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "columbia-roan-mountain-jacket-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "columbia-roan-mountain-jacket-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "columbia-roan-mountain-jacket-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "columbia-roan-mountain-jacket-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "columbia-roan-mountain-jacket-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      }
+    ]
+  },
+  {
+    "id": "kuhl-rydr-pants-mens",
+    "name": "Rydr Pants Men's",
+    "brand": "Kuhl",
+    "price": 98.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "travel",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
+    "description": "Rugged cotton-blend pant with articulated knees.",
+    "url": "https://www.travelcountry.com/shop/kuhl/rydr-pants-mens.html",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "kuhl-rydr-pants-mens-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "kuhl-rydr-pants-mens-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "kuhl-rydr-pants-mens-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-rydr-pants-mens-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "kuhl-rydr-pants-mens-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "kuhl-rydr-pants-mens-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "kuhl-rydr-pants-mens-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "kuhl-radikl-pants-mens",
+    "name": "Radikl Pants Men's",
+    "brand": "Kuhl",
+    "price": 108.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "travel",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
+    "description": "Hybrid stretch pant — trail performance, street looks.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "kuhl-radikl-pants-mens-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "kuhl-radikl-pants-mens-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-radikl-pants-mens-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "kuhl-radikl-pants-mens-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "kuhl-radikl-pants-mens-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "kuhl-radikl-pants-mens-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-radikl-pants-mens-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "kuhl-renegade-pant-mens",
+    "name": "Renegade Pant Men's",
+    "brand": "Kuhl",
+    "price": 98.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "travel",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+    "description": "Quick-dry softshell trail pant with stealth cargo pockets.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "kuhl-renegade-pant-mens-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "kuhl-renegade-pant-mens-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "kuhl-renegade-pant-mens-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "kuhl-renegade-pant-mens-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "kuhl-renegade-pant-mens-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "kuhl-renegade-pant-mens-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "kuhl-renegade-pant-mens-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "kuhl-renegade-shorts-mens",
+    "name": "Renegade Shorts Men's",
+    "brand": "Kuhl",
+    "price": 84.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-shorts",
+    "tags": [
+      "hike",
+      "travel",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+    "description": "10-inch quick-dry shorts for hot-weather miles.",
+    "url": "https://www.travelcountry.com/shop/kuhl/renegade-shorts-mens.html",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "kuhl-renegade-shorts-mens-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-renegade-shorts-mens-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "kuhl-renegade-shorts-mens-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "kuhl-renegade-shorts-mens-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "kuhl-renegade-shorts-mens-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "kuhl-renegade-shorts-mens-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "kuhl-renegade-shorts-mens-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "kuhl-resistor-air-pants-mens",
+    "name": "Resistor Air Pants Men's",
+    "brand": "Kuhl",
+    "price": 128.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "travel",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
+    "description": "Featherweight, breathable pant built for heat.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "kuhl-resistor-air-pants-mens-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-resistor-air-pants-mens-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "kuhl-resistor-air-pants-mens-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "kuhl-resistor-air-pants-mens-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "kuhl-resistor-air-pants-mens-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "kuhl-resistor-air-pants-mens-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "kuhl-resistor-air-pants-mens-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "kuhl-cabo-pants-womens",
+    "name": "Cabo Pants Women's",
+    "brand": "Kuhl",
+    "price": 98.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "travel",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+    "description": "Soft stretch pant with a relaxed, roll-up-friendly cut.",
+    "url": "https://www.travelcountry.com/shop/kuhl/cabo-pants-womens.html",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "kuhl-cabo-pants-womens-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "kuhl-cabo-pants-womens-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "kuhl-cabo-pants-womens-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-cabo-pants-womens-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "kuhl-cabo-pants-womens-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "kuhl-cabo-pants-womens-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "kuhl-cabo-pants-womens-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "kuhl-freeflex-roll-up-pants-womens",
+    "name": "Freeflex Roll-Up Pants Women's",
+    "brand": "Kuhl",
+    "price": 108.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "travel",
+      "spring",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
+    "description": "Water-resistant stretch pant that converts for creek crossings.",
+    "url": "https://www.travelcountry.com/shop/kuhl/freeflex-roll-up-pants-womens.html",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "kuhl-freeflex-roll-up-pants-womens-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "kuhl-freeflex-roll-up-pants-womens-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "kuhl-freeflex-roll-up-pants-womens-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-freeflex-roll-up-pants-womens-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "kuhl-freeflex-roll-up-pants-womens-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "kuhl-freeflex-roll-up-pants-womens-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "kuhl-freeflex-roll-up-pants-womens-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "kuhl-haven-pants-womens",
+    "name": "Haven Pants Women's",
+    "brand": "Kuhl",
+    "price": 128.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "travel",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
+    "description": "Soft, structured pant for trail-to-town days.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "kuhl-haven-pants-womens-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "kuhl-haven-pants-womens-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "kuhl-haven-pants-womens-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "kuhl-haven-pants-womens-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "kuhl-haven-pants-womens-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "kuhl-haven-pants-womens-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "kuhl-haven-pants-womens-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "kuhl-trekr-shorts-womens",
+    "name": "Trekr Shorts 5.5\" Women's",
+    "brand": "Kuhl",
+    "price": 69.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-shorts",
+    "tags": [
+      "hike",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+    "description": "Light stretch shorts with a no-fuss waistband.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "kuhl-trekr-shorts-womens-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "kuhl-trekr-shorts-womens-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "kuhl-trekr-shorts-womens-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "kuhl-trekr-shorts-womens-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "kuhl-trekr-shorts-womens-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "kuhl-trekr-shorts-womens-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "kuhl-trekr-shorts-womens-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "prana-elle-shorts-womens",
+    "name": "Elle Shorts Women's",
+    "brand": "prAna",
+    "price": 69,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-shorts",
+    "tags": [
+      "hike",
+      "climb",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+    "description": "Organic-cotton stretch shorts that move with you.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "prana-elle-shorts-womens-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "prana-elle-shorts-womens-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "prana-elle-shorts-womens-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "prana-elle-shorts-womens-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "prana-elle-shorts-womens-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "prana-elle-shorts-womens-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "prana-elle-shorts-womens-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "prana-koen-pants-womens",
+    "name": "Koen Pants Women's",
+    "brand": "prAna",
+    "price": 95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "climb",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
+    "description": "Versatile stretch pant for crag and coffee shop.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "prana-koen-pants-womens-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "prana-koen-pants-womens-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "prana-koen-pants-womens-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "prana-koen-pants-womens-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "prana-koen-pants-womens-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "prana-koen-pants-womens-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "prana-koen-pants-womens-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "prana-railay-straight-pants-womens",
+    "name": "Railay Straight Pants Women's",
+    "brand": "prAna",
+    "price": 94.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "climb",
+      "hike",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
+    "description": "Climbing-inspired straight-leg pant in stretch fabric.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "prana-railay-straight-pants-womens-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "prana-railay-straight-pants-womens-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "prana-railay-straight-pants-womens-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "prana-railay-straight-pants-womens-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "prana-railay-straight-pants-womens-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "prana-railay-straight-pants-womens-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "prana-railay-straight-pants-womens-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "prana-brion-pants-mens",
+    "name": "Brion Pants Men's",
+    "brand": "prAna",
+    "price": 67.95,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "climb",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
+    "description": "Slim-fit stretch pant — the Zion's city cousin.",
+    "url": "https://www.travelcountry.com/shop/prana/brion-pants-mens.html",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "prana-brion-pants-mens-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "prana-brion-pants-mens-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "prana-brion-pants-mens-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "prana-brion-pants-mens-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "prana-brion-pants-mens-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "prana-brion-pants-mens-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "prana-brion-pants-mens-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "north-face-sprag-5-pocket-pants-mens",
+    "name": "Sprag 5-Pocket Pants Men's",
+    "brand": "The North Face",
+    "price": 60,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "hike",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+    "description": "Durable flex pant with a classic 5-pocket cut.",
+    "url": "https://www.travelcountry.com/shop/north-face/sprag-5-pocket-pants-mens-sale.html",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "north-face-sprag-5-pocket-pants-mens-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "north-face-sprag-5-pocket-pants-mens-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "north-face-sprag-5-pocket-pants-mens-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "north-face-sprag-5-pocket-pants-mens-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "north-face-sprag-5-pocket-pants-mens-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "north-face-sprag-5-pocket-pants-mens-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "north-face-sprag-5-pocket-pants-mens-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "free-fly-breeze-pants-mens",
+    "name": "Breeze Pants Men's",
+    "brand": "Free Fly",
+    "price": 108,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-hiking",
+    "tags": [
+      "travel",
+      "paddle",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b3d97a1?w=800&q=80",
+    "description": "Buttery-soft bamboo blend — sun protection and all-day comfort.",
+    "url": "https://www.travelcountry.com/shop/free-fly/breeze-pants-mens.html",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "free-fly-breeze-pants-mens-mens-28",
+        "size": "28",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "free-fly-breeze-pants-mens-mens-30",
+        "size": "30",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "free-fly-breeze-pants-mens-mens-32",
+        "size": "32",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "free-fly-breeze-pants-mens-mens-34",
+        "size": "34",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "free-fly-breeze-pants-mens-mens-36",
+        "size": "36",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "free-fly-breeze-pants-mens-mens-38",
+        "size": "38",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "free-fly-breeze-pants-mens-mens-40",
+        "size": "40",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "patagonia-barely-baggies-shorts-womens",
+    "name": "Barely Baggies Shorts Women's",
+    "brand": "Patagonia",
+    "price": 55.2,
+    "category": "clothing",
+    "slot": "pants",
+    "variant": "pants-shorts",
+    "tags": [
+      "paddle",
+      "water",
+      "summer",
+      "hot",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+    "description": "Quick-dry recycled nylon shorts for water and trail.",
+    "sizeType": "bottom",
+    "variants": [
+      {
+        "sku": "patagonia-barely-baggies-shorts-womens-womens-28",
+        "size": "28",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "patagonia-barely-baggies-shorts-womens-womens-30",
+        "size": "30",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "patagonia-barely-baggies-shorts-womens-womens-32",
+        "size": "32",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "patagonia-barely-baggies-shorts-womens-womens-34",
+        "size": "34",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "patagonia-barely-baggies-shorts-womens-womens-36",
+        "size": "36",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "patagonia-barely-baggies-shorts-womens-womens-38",
+        "size": "38",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "patagonia-barely-baggies-shorts-womens-womens-40",
+        "size": "40",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "columbia-pfg-tamiami-ii-ls-shirt-mens",
+    "name": "PFG Tamiami II Long Sleeve Shirt Men's",
+    "brand": "Columbia",
+    "price": 50,
+    "category": "clothing",
+    "slot": "baselayer",
+    "variant": "baselayer-sun",
+    "tags": [
+      "paddle",
+      "water",
+      "hot",
+      "summer",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "description": "Vented UPF 40 fishing shirt — the Florida uniform.",
+    "url": "https://www.travelcountry.com/shop/columbia/pfg-tamiami-ii-long-sleeve-shirt-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "columbia-pfg-tamiami-ii-ls-shirt-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "columbia-pfg-tamiami-ii-ls-shirt-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "columbia-pfg-tamiami-ii-ls-shirt-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "columbia-pfg-tamiami-ii-ls-shirt-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "columbia-pfg-tamiami-ii-ls-shirt-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "columbia-pfg-tamiami-ii-ls-shirt-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "columbia-pfg-terminal-deflector-ls-shirt-mens",
+    "name": "PFG Terminal Deflector Long Sleeve Shirt Men's",
+    "brand": "Columbia",
+    "price": 45,
+    "category": "clothing",
+    "slot": "baselayer",
+    "variant": "baselayer-sun",
+    "tags": [
+      "paddle",
+      "water",
+      "hot",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "description": "UPF 50 cooling sun shirt for long days on the water.",
+    "url": "https://www.travelcountry.com/shop/columbia/pfg-terminal-deflector-printed-long-sleeve-shirt.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "columbia-pfg-terminal-deflector-ls-shirt-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "columbia-pfg-terminal-deflector-ls-shirt-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "columbia-pfg-terminal-deflector-ls-shirt-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "columbia-pfg-terminal-deflector-ls-shirt-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "columbia-pfg-terminal-deflector-ls-shirt-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "columbia-pfg-terminal-deflector-ls-shirt-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "arcteryx-cormac-downword-ss-shirt-mens",
+    "name": "Cormac Downword Short Sleeve Shirt Men's",
+    "brand": "Arc'teryx",
+    "price": 90,
+    "category": "clothing",
+    "slot": "baselayer",
+    "variant": "baselayer-sun",
+    "tags": [
+      "hike",
+      "travel",
+      "hot",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "description": "Featherlight tech tee with UPF protection and fast dry time.",
+    "url": "https://www.travelcountry.com/shop/arcteryx/cormac-downword-short-sleve-shirt-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "arcteryx-cormac-downword-ss-shirt-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "arcteryx-cormac-downword-ss-shirt-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "arcteryx-cormac-downword-ss-shirt-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "arcteryx-cormac-downword-ss-shirt-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "arcteryx-cormac-downword-ss-shirt-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "arcteryx-cormac-downword-ss-shirt-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      }
+    ]
+  },
+  {
+    "id": "smartwool-merino-250-baselayer-bottom-mens",
+    "name": "Merino 250 Baselayer Bottom Men's",
+    "brand": "Smartwool",
+    "price": 120,
+    "category": "clothing",
+    "slot": "baselayer",
+    "variant": "baselayer-merino",
+    "tags": [
+      "snow",
+      "cold",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1542327897-d73f4005b533?w=800&q=80",
+    "description": "100% merino long underwear for serious cold.",
+    "url": "https://www.travelcountry.com/shop/smartwool/merino-250-baselayer-bottom-mens.html",
+    "sizeType": "top",
+    "variants": [
+      {
+        "sku": "smartwool-merino-250-baselayer-bottom-mens-mens-xs",
+        "size": "XS",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "smartwool-merino-250-baselayer-bottom-mens-mens-s",
+        "size": "S",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "smartwool-merino-250-baselayer-bottom-mens-mens-m",
+        "size": "M",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "smartwool-merino-250-baselayer-bottom-mens-mens-l",
+        "size": "L",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "smartwool-merino-250-baselayer-bottom-mens-mens-xl",
+        "size": "XL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "smartwool-merino-250-baselayer-bottom-mens-mens-xxl",
+        "size": "XXL",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "smartwool-hike-light-cushion-low-ankle-socks",
+    "name": "Hike Light Cushion Low Ankle Socks",
+    "brand": "Smartwool",
+    "price": 20,
+    "category": "clothing",
+    "slot": "socks",
+    "variant": "socks",
+    "tags": [
+      "hike",
+      "summer",
+      "spring",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1542327897-d73f4005b533?w=800&q=80",
+    "description": "Merino hiking socks with Indestructawool durability.",
+    "url": "https://www.travelcountry.com/shop/smartwool/hike-light-cushion-low-ankle-socks.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "smartwool-hike-light-cushion-low-ankle-socks-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "smartwool-hike-light-cushion-low-ankle-socks-womens",
+    "name": "Hike Light Cushion Low Ankle Socks Women's",
+    "brand": "Smartwool",
+    "price": 20,
+    "category": "clothing",
+    "slot": "socks",
+    "variant": "socks",
+    "tags": [
+      "hike",
+      "summer",
+      "spring",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1542327897-d73f4005b533?w=800&q=80",
+    "description": "Women's-specific fit, light cushion, merino comfort.",
+    "url": "https://www.travelcountry.com/shop/smartwool/hike-light-cushion-low-ankle-socks-womens.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "smartwool-hike-light-cushion-low-ankle-socks-womens-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "smartwool-mountaineer-max-cushion-crew-socks",
+    "name": "Mountaineer Classic Edition Maximum Cushion Crew Socks",
+    "brand": "Smartwool",
+    "price": 28,
+    "category": "clothing",
+    "slot": "socks",
+    "variant": "socks",
+    "tags": [
+      "hike",
+      "backpack",
+      "snow",
+      "cold",
+      "winter",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1542327897-d73f4005b533?w=800&q=80",
+    "description": "Max-cushion merino crew for heavy packs and cold trails.",
+    "url": "https://www.travelcountry.com/shop/smartwool/mountaineer-classic-edition-maximum-cushion-crew-socks.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "smartwool-mountaineer-max-cushion-crew-socks-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "smartwool-mountaineering-extra-heavy-crew-socks",
+    "name": "Mountaineering Extra Heavy Crew Socks",
+    "brand": "Smartwool",
+    "price": 27,
+    "category": "clothing",
+    "slot": "socks",
+    "variant": "socks",
+    "tags": [
+      "snow",
+      "cold",
+      "winter",
+      "altitude"
+    ],
+    "image": "https://images.unsplash.com/photo-1542327897-d73f4005b533?w=800&q=80",
+    "description": "Extra-heavy cushion for severe-condition mountaineering.",
+    "url": "https://www.travelcountry.com/shop/smartwool/mountaineering-socks.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "smartwool-mountaineering-extra-heavy-crew-socks-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "smartwool-phd-outdoor-light-micro-socks-mens",
+    "name": "PhD Outdoor Light Micro Hiking Socks Men's",
+    "brand": "Smartwool",
+    "price": 21,
+    "category": "clothing",
+    "slot": "socks",
+    "variant": "socks",
+    "tags": [
+      "hike",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1542327897-d73f4005b533?w=800&q=80",
+    "description": "Low-profile merino micro sock for warm-weather hiking.",
+    "url": "https://www.travelcountry.com/shop/smartwool/phd-outdoor-light-micro-hiking-socks-mens.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "smartwool-phd-outdoor-light-micro-socks-mens-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "smartwool-everyday-cushion-no-show-socks-womens",
+    "name": "Everyday Cushion No Show Socks Women's",
+    "brand": "Smartwool",
+    "price": 16,
+    "category": "clothing",
+    "slot": "socks",
+    "variant": "socks",
+    "tags": [
+      "travel",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1542327897-d73f4005b533?w=800&q=80",
+    "description": "Everyday merino no-shows that disappear in sneakers.",
+    "url": "https://www.travelcountry.com/shop/smartwool/Everyday-Cushion-No-Show-Socks-Womens.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "smartwool-everyday-cushion-no-show-socks-womens-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "keen-targhee-iv-mid-wp-boots-mens",
+    "name": "Targhee IV Mid Waterproof Hiking Boots Men's",
+    "brand": "Keen",
+    "price": 180,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-mid",
+    "tags": [
+      "hike",
+      "backpack",
+      "wet",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1542840411-fe5d246fffd7?w=800&q=80",
+    "description": "The next-gen Targhee: waterproof, wide toe box, all-terrain grip.",
+    "url": "https://www.travelcountry.com/shop/keen/targhee-iv-mid-waterproof-hiking-boots-mens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iv-mid-wp-boots-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "keen-targhee-iv-wp-hiking-shoes-mens",
+    "name": "Targhee IV Waterproof Hiking Shoes Men's",
+    "brand": "Keen",
+    "price": 170,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-low",
+    "tags": [
+      "hike",
+      "travel",
+      "wet"
+    ],
+    "image": "https://images.unsplash.com/photo-1574290292946-2cb8d2bc945a?w=800&q=80",
+    "description": "Low-cut Targhee IV for fast day hikes in any weather.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "keen-targhee-iv-wp-hiking-shoes-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "llbean-bean-boots-8-mens",
+    "name": "Bean Boots 8\" Men's",
+    "brand": "L.L.Bean",
+    "price": 149,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-mid",
+    "tags": [
+      "travel",
+      "wet",
+      "fall",
+      "winter"
+    ],
+    "image": "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=800&q=80",
+    "description": "Maine-made, weather-ready — the original duck boot.",
+    "url": "https://www.travelcountry.com/shop/llbean/bean-boots-8-mens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "llbean-bean-boots-8-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      }
+    ]
+  },
+  {
+    "id": "oboz-sawtooth-x-mid-bdry-boots-mens",
+    "name": "Sawtooth X Mid B-DRY Waterproof Boots Men's",
+    "brand": "Oboz",
+    "price": 179.95,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-mid",
+    "tags": [
+      "hike",
+      "backpack",
+      "wet",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1542840411-fe5d246fffd7?w=800&q=80",
+    "description": "Supportive waterproof hiker with O FIT insole included.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "oboz-sawtooth-x-mid-bdry-boots-womens",
+    "name": "Sawtooth X Mid B-DRY Waterproof Boots Women's",
+    "brand": "Oboz",
+    "price": 179.95,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-mid",
+    "tags": [
+      "hike",
+      "backpack",
+      "wet",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1542840411-fe5d246fffd7?w=800&q=80",
+    "description": "Women's-specific last with the same bombproof build.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "oboz-sawtooth-x-mid-bdry-boots-womens-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "hoka-anacapa-2-mid-gtx-boots-mens",
+    "name": "Anacapa 2 Mid GTX Boots Men's",
+    "brand": "Hoka",
+    "price": 195,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-mid",
+    "tags": [
+      "hike",
+      "backpack",
+      "wet"
+    ],
+    "image": "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=800&q=80",
+    "description": "Gore-Tex hiker with Hoka's signature cushioned ride.",
+    "url": "https://www.travelcountry.com/shop/hoka/anacapa-2-mid-gore-tex-hiking-shoes-mens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "hoka-anacapa-2-mid-gtx-boots-womens",
+    "name": "Anacapa 2 Mid GTX Boots Women's",
+    "brand": "Hoka",
+    "price": 195,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-mid",
+    "tags": [
+      "hike",
+      "backpack",
+      "wet"
+    ],
+    "image": "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=800&q=80",
+    "description": "Plush, stable and waterproof — miles feel shorter.",
+    "url": "https://www.travelcountry.com/shop/hoka/anacapa-2-mid-gore-tex-hiking-shoes-womens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "hoka-anacapa-2-mid-gtx-boots-womens-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "hoka-speedgoat-6-shoes-mens",
+    "name": "Speedgoat 6 Shoes Men's",
+    "brand": "Hoka",
+    "price": 155,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-low",
+    "tags": [
+      "hike",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1574290292946-2cb8d2bc945a?w=800&q=80",
+    "description": "Legendary trail runner with Vibram Megagrip traction.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "hoka-speedgoat-6-shoes-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "altra-lone-peak-9-waterproof-mid-mens",
+    "name": "Lone Peak 9 Waterproof Mid Shoes Men's",
+    "brand": "Altra",
+    "price": 170,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-mid",
+    "tags": [
+      "hike",
+      "backpack",
+      "wet"
+    ],
+    "image": "https://images.unsplash.com/photo-1574290292946-2cb8d2bc945a?w=800&q=80",
+    "description": "Zero-drop, foot-shaped, waterproof — thru-hiker favorite.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "altra-lone-peak-9-waterproof-mid-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "merrell-jungle-moc-shoes-mens",
+    "name": "Jungle Moc Shoes Men's",
+    "brand": "Merrell",
+    "price": 120,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-low",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1574290292946-2cb8d2bc945a?w=800&q=80",
+    "description": "The slip-on that started it all. Camp shoe royalty.",
+    "url": "https://www.travelcountry.com/shop/merrell/jungle-moc-shoes-mens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-jungle-moc-shoes-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      }
+    ]
+  },
+  {
+    "id": "merrell-nova-3-shoes-mens",
+    "name": "Nova 3 Shoes Men's",
+    "brand": "Merrell",
+    "price": 110,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-low",
+    "tags": [
+      "hike",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1574290292946-2cb8d2bc945a?w=800&q=80",
+    "description": "Light trail shoe for everyday miles.",
+    "url": "https://www.travelcountry.com/shop/merrell/nova-3-shoes-mens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "merrell-nova-3-shoes-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "merrell-moab-speed-2-shoes-mens",
+    "name": "Moab Speed 2 Shoes Men's",
+    "brand": "Merrell",
+    "price": 140,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-low",
+    "tags": [
+      "hike",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1574290292946-2cb8d2bc945a?w=800&q=80",
+    "description": "Moab comfort in a faster, lighter package.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "merrell-moab-speed-2-shoes-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "merrell-siren-4-shoes-womens",
+    "name": "Siren 4 Shoes Women's",
+    "brand": "Merrell",
+    "price": 120,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-low",
+    "tags": [
+      "hike",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1574290292946-2cb8d2bc945a?w=800&q=80",
+    "description": "Women's hiker tuned for fit and trail feel.",
+    "url": "https://www.travelcountry.com/shop/merrell/siren-4-shoes-womens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-siren-4-shoes-womens-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "merrell-hydro-moc-water-shoes-mens",
+    "name": "Hydro Moc Water Shoes Men's",
+    "brand": "Merrell",
+    "price": 50,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-sandal",
+    "tags": [
+      "water",
+      "paddle",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+    "description": "Drainable EVA water shoe for springs and shorelines.",
+    "url": "https://www.travelcountry.com/shop/merrell/hydro-moc-water-shoes-mens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "merrell-hydro-moc-water-shoes-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      }
+    ]
+  },
+  {
+    "id": "holo-footwear-maverick-shoes-mens",
+    "name": "Maverick Shoes Men's",
+    "brand": "Holo Footwear",
+    "price": 49.97,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-low",
+    "tags": [
+      "hike",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1574290292946-2cb8d2bc945a?w=800&q=80",
+    "description": "Sustainable everyday outdoor sneaker.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "holo-footwear-maverick-shoes-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "chaco-z-cloud-sandals-womens",
+    "name": "Z/Cloud Sandals Women's",
+    "brand": "Chaco",
+    "price": 100,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-sandal",
+    "tags": [
+      "paddle",
+      "travel",
+      "summer",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1564701173-3893f4c8b95c?w=800&q=80",
+    "description": "Cloud-cushioned LUVSEAT footbed, women's webbing fit.",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-z-cloud-sandals-womens-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "chaco-lowdown-sandals-womens",
+    "name": "Lowdown Sandals Women's",
+    "brand": "Chaco",
+    "price": 69.95,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-sandal",
+    "tags": [
+      "travel",
+      "summer",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1564701173-3893f4c8b95c?w=800&q=80",
+    "description": "Lighter, lower-profile take on the classic Z.",
+    "url": "https://www.travelcountry.com/shop/chaco/lowdown-sandals-womens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-lowdown-sandals-womens-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "chaco-lowdown-sandals-mens",
+    "name": "Lowdown Sandals Men's",
+    "brand": "Chaco",
+    "price": 67.99,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-sandal",
+    "tags": [
+      "travel",
+      "summer",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+    "description": "Everyday adventure sandal, scaled down for speed.",
+    "url": "https://www.travelcountry.com/shop/chaco/lowdown-sandals-mens-sale.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-lowdown-sandals-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "chaco-chillos-slide-sandals-womens",
+    "name": "Chillos Slide Sandals Women's",
+    "brand": "Chaco",
+    "price": 59.95,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-sandal",
+    "tags": [
+      "travel",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1564701173-3893f4c8b95c?w=800&q=80",
+    "description": "Pillowy recovery slide for after the trail.",
+    "url": "https://www.travelcountry.com/shop/chaco/chillos-slide-sandals-womens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 1
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-chillos-slide-sandals-womens-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "chaco-playa-pro-web-sandals-mens",
+    "name": "Playa Pro Web Sandals Men's",
+    "brand": "Chaco",
+    "price": 80,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-sandal",
+    "tags": [
+      "travel",
+      "summer",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+    "description": "Travel-friendly webbing sandal with toe-loop-free comfort.",
+    "url": "https://www.travelcountry.com/shop/chaco/playa-pro-web-sandals-mens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-playa-pro-web-sandals-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "chaco-z1-npf-sandals-mens",
+    "name": "Z/1 National Park Foundation Sandals Men's",
+    "brand": "Chaco",
+    "price": 95,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-sandal",
+    "tags": [
+      "paddle",
+      "travel",
+      "summer",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=800&q=80",
+    "description": "Classic Z/1 in National Park Foundation colors.",
+    "url": "https://www.travelcountry.com/shop/chaco/z1-national-park-foundation-sandals-mens-sale.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-7",
+        "size": "7",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-7.5",
+        "size": "7.5",
+        "fit": "mens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-8",
+        "size": "8",
+        "fit": "mens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-8.5",
+        "size": "8.5",
+        "fit": "mens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-9",
+        "size": "9",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-9.5",
+        "size": "9.5",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-10",
+        "size": "10",
+        "fit": "mens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-10.5",
+        "size": "10.5",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-11",
+        "size": "11",
+        "fit": "mens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-11.5",
+        "size": "11.5",
+        "fit": "mens",
+        "inventoryQuantity": 2
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-12",
+        "size": "12",
+        "fit": "mens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "chaco-z1-npf-sandals-mens-mens-13",
+        "size": "13",
+        "fit": "mens",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "teva-original-universal-sandals-womens",
+    "name": "Original Universal Sandals Women's",
+    "brand": "Teva",
+    "price": 56,
+    "category": "footwear",
+    "slot": "boots",
+    "variant": "boots-sandal",
+    "tags": [
+      "travel",
+      "summer",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1564701173-3893f4c8b95c?w=800&q=80",
+    "description": "The 1984 original — simple straps, endless summers.",
+    "url": "https://www.travelcountry.com/shop/teva/original-universal-sandals-womens.html",
+    "sizeType": "footwear",
+    "variants": [
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-5.5",
+        "size": "5.5",
+        "fit": "womens",
+        "inventoryQuantity": 8
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-6",
+        "size": "6",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-6.5",
+        "size": "6.5",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-7",
+        "size": "7",
+        "fit": "womens",
+        "inventoryQuantity": 0
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-7.5",
+        "size": "7.5",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-8",
+        "size": "8",
+        "fit": "womens",
+        "inventoryQuantity": 6
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-8.5",
+        "size": "8.5",
+        "fit": "womens",
+        "inventoryQuantity": 5
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-9",
+        "size": "9",
+        "fit": "womens",
+        "inventoryQuantity": 3
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-9.5",
+        "size": "9.5",
+        "fit": "womens",
+        "inventoryQuantity": 4
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-10",
+        "size": "10",
+        "fit": "womens",
+        "inventoryQuantity": 7
+      },
+      {
+        "sku": "teva-original-universal-sandals-womens-womens-11",
+        "size": "11",
+        "fit": "womens",
+        "inventoryQuantity": 2
+      }
+    ]
+  },
+  {
+    "id": "osprey-talon-6",
+    "name": "Talon 6 Waist Pack",
+    "brand": "Osprey",
+    "price": 75,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "hike",
+      "travel",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "Lumbar pack with two bottle pockets for fast day missions.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/talon-6.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-talon-6-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "osprey-talon-11",
+    "name": "Talon 11 Backpack",
+    "brand": "Osprey",
+    "price": 110,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "hike",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "Snug, stable 11L for runs, rides and short hikes.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/talon-11-backpack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-talon-11-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
+  },
+  {
+    "id": "osprey-talon-26",
+    "name": "Talon 26 Backpack",
+    "brand": "Osprey",
+    "price": 140,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "hike",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "The do-it-all daypack with AirScape back panel.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/talon-26-backpack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-talon-26-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "osprey-talon-36",
+    "name": "Talon 36 Backpack",
+    "brand": "Osprey",
+    "price": 180,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-large",
+    "tags": [
+      "hike",
+      "backpack"
+    ],
+    "image": "https://images.unsplash.com/photo-1581791534100-5e8b1de63b18?w=800&q=80",
+    "description": "Big-day to overnight capacity in a body-hugging carry.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/talon-36-backpack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-talon-36-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "osprey-talon-44",
+    "name": "Talon 44 Backpack",
+    "brand": "Osprey",
+    "price": 200,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-large",
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1581791534100-5e8b1de63b18?w=800&q=80",
+    "description": "Ultralight weekender that moves like a daypack.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/talon-44-backpack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-talon-44-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "osprey-daylite-backpack",
+    "name": "Daylite Backpack",
+    "brand": "Osprey",
+    "price": 70,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "travel",
+      "hike"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "Simple, durable everyday pack — errands to day hikes.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/daylite-backpack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-daylite-backpack-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "osprey-daylite-cinch",
+    "name": "Daylite Cinch Backpack",
+    "brand": "Osprey",
+    "price": 65,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "Cinch-top daypack with hydration sleeve.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/daylite-cinch.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-daylite-cinch-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "osprey-axis-24",
+    "name": "Axis 24 Daypack",
+    "brand": "Osprey",
+    "price": 100,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "24L school-to-trail pack with 16\" laptop sleeve.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/axis-24-daypack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-axis-24-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "osprey-arcane-large-day",
+    "name": "Arcane Large Day Daypack",
+    "brand": "Osprey",
+    "price": 69.99,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "Clean-lined recycled-fabric commuter.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/arcane-large-day-daypack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-arcane-large-day-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "osprey-archeon-24",
+    "name": "Archeon 24 Backpack",
+    "brand": "Osprey",
+    "price": 99.99,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "travel",
+      "hike"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "Burly recycled canvas pack for town and trail.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-archeon-24-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "osprey-atmos-ag-lt-50-mens",
+    "name": "Atmos AG LT 50 Backpack Men's",
+    "brand": "Osprey",
+    "price": 290,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-large",
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1581791534100-5e8b1de63b18?w=800&q=80",
+    "description": "Anti-Gravity suspension, trimmed down for lighter loads.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/atmos-ag-lt-50-backpack-mens.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-atmos-ag-lt-50-mens-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 1
+      }
+    ]
+  },
+  {
+    "id": "osprey-farpoint-40-mens",
+    "name": "Farpoint 40 Backpack Men's",
+    "brand": "Osprey",
+    "price": 185,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-large",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1581791534100-5e8b1de63b18?w=800&q=80",
+    "description": "Carry-on-size travel pack with stowable harness.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/farpoint-40-backpack-mens.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-farpoint-40-mens-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "osprey-farpoint-70-mens",
+    "name": "Farpoint 70 Backpack Men's",
+    "brand": "Osprey",
+    "price": 230,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-large",
+    "tags": [
+      "travel",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1581791534100-5e8b1de63b18?w=800&q=80",
+    "description": "70L travel hauler with zip-off daypack.",
+    "url": "https://www.travelcountry.com/shop/osprey-packs/farpoint-70-backpack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "osprey-farpoint-70-mens-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "camelbak-mule-12-hydration-pack-womens",
+    "name": "M.U.L.E. 12 100oz Hydration Pack Women's",
+    "brand": "CamelBak",
+    "price": 105.99,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "hike",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "Women's-fit hydration pack with 3L Crux reservoir.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "camelbak-mule-12-hydration-pack-womens-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "camelbak-hydrobak-light-50oz",
+    "name": "Hydrobak Light 50oz Hydration Pack",
+    "brand": "CamelBak",
+    "price": 60,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "hike",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "Minimalist hydration for short, hot outings.",
+    "url": "https://www.travelcountry.com/shop/camelbak/hydrobak-light-50oz-hydration-pack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "camelbak-hydrobak-light-50oz-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "camelbak-fourteener-26-hydration-pack",
+    "name": "Fourteener 26 100oz Hydration Pack",
+    "brand": "CamelBak",
+    "price": 165,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-day",
+    "tags": [
+      "hike",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1622260614153-03223fb72052?w=800&q=80",
+    "description": "Full-feature hydration daypack for all-day pushes.",
+    "url": "https://www.travelcountry.com/shop/camelbak/fourteener-26-100-oz-hydration-pack.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "camelbak-fourteener-26-hydration-pack-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "eagle-creek-cargo-hauler-duffel-40l",
+    "name": "Cargo Hauler Duffel 40L",
+    "brand": "Eagle Creek",
+    "price": 119,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-duffel",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1437207601663-92e5b29ce4d1?w=800&q=80",
+    "description": "Weather-resistant, backpack-able adventure duffel.",
+    "url": "https://www.travelcountry.com/shop/eagle-creek/cargo-hauler-duffel-40l.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eagle-creek-cargo-hauler-duffel-40l-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "eagle-creek-cargo-hauler-duffel-60l",
+    "name": "Cargo Hauler Duffel 60L",
+    "brand": "Eagle Creek",
+    "price": 139,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-duffel",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1437207601663-92e5b29ce4d1?w=800&q=80",
+    "description": "The 60L sweet spot for week-long trips.",
+    "url": "https://www.travelcountry.com/shop/eagle-creek/cargo-hauler-duffel-60l.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eagle-creek-cargo-hauler-duffel-60l-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "eagle-creek-cargo-hauler-duffel-90l",
+    "name": "Cargo Hauler Duffel 90L",
+    "brand": "Eagle Creek",
+    "price": 141.75,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-duffel",
+    "tags": [
+      "travel",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1437207601663-92e5b29ce4d1?w=800&q=80",
+    "description": "Expedition-size haul with bombproof fabric.",
+    "url": "https://www.travelcountry.com/shop/eagle-creek/cargo-hauler-duffel-90l.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eagle-creek-cargo-hauler-duffel-90l-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "eagle-creek-gear-warrior-wheeled-carry-on",
+    "name": "Gear Warrior Wheeled Duffel Carry On",
+    "brand": "Eagle Creek",
+    "price": 299,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-duffel",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1437207601663-92e5b29ce4d1?w=800&q=80",
+    "description": "Rugged wheeled carry-on in recycled fabric.",
+    "url": "https://www.travelcountry.com/shop/eagle-creek/gear-warrior-wheeled-duffel-carry-on.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eagle-creek-gear-warrior-wheeled-carry-on-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "eagle-creek-expanse-wheeled-duffel-100l",
+    "name": "Expanse Wheeled Duffel 100L / 30\"",
+    "brand": "Eagle Creek",
+    "price": 329,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-duffel",
+    "tags": [
+      "travel",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1437207601663-92e5b29ce4d1?w=800&q=80",
+    "description": "Big-trip wheeled duffel with treaded wheels.",
+    "url": "https://www.travelcountry.com/shop/eagle-creek/expanse-wheeled-duffel-100l-30.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eagle-creek-expanse-wheeled-duffel-100l-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "eagle-creek-cargo-hauler-xt-wheeled-carry-on",
+    "name": "Cargo Hauler XT 21.5\" Wheeled Duffel International Carry-On",
+    "brand": "Eagle Creek",
+    "price": 259,
+    "category": "gear",
+    "slot": "pack",
+    "variant": "pack-duffel",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1437207601663-92e5b29ce4d1?w=800&q=80",
+    "description": "International carry-on size, expedition durability.",
+    "url": "https://www.travelcountry.com/shop/eagle-creek/cargo-hauler-xt-215-wheeled-duffel-international-carry-on.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eagle-creek-cargo-hauler-xt-wheeled-carry-on-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "mountain-hardwear-bishop-pass-15f-sleeping-bag",
+    "name": "Bishop Pass 15F Sleeping Bag",
+    "brand": "Mountain Hardwear",
+    "price": 300,
+    "category": "gear",
+    "slot": "sleeping-bag",
+    "variant": "shelter-sleepingbag",
+    "tags": [
+      "backpack",
+      "multiday",
+      "cold",
+      "winter",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1517824806704-9040b037703b?w=800&q=80",
+    "description": "650-fill down, 15°F rating, with sleeping pad loops.",
+    "url": "https://www.travelcountry.com/shop/mountain-hardwear/bishop-pass-sleeping-bag-15f-9c-reg.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "mountain-hardwear-bishop-pass-15f-sleeping-bag-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "marmot-trestles-elite-eco-30-sleeping-bag",
+    "name": "Trestles Elite Eco 30 Sleeping Bag",
+    "brand": "Marmot",
+    "price": 149,
+    "category": "gear",
+    "slot": "sleeping-bag",
+    "variant": "shelter-sleepingbag",
+    "tags": [
+      "backpack",
+      "multiday",
+      "spring",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1517824806704-9040b037703b?w=800&q=80",
+    "description": "Recycled synthetic 30°F bag — warm even when damp.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "marmot-trestles-elite-eco-30-sleeping-bag-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "nemo-disco-30-endless-promise-sleeping-bag",
+    "name": "Disco 30 Endless Promise Sleeping Bag",
+    "brand": "Nemo",
+    "price": 240,
+    "category": "gear",
+    "slot": "sleeping-bag",
+    "variant": "shelter-sleepingbag",
+    "tags": [
+      "backpack",
+      "multiday",
+      "spring",
+      "fall"
+    ],
+    "image": "https://images.unsplash.com/photo-1517824806704-9040b037703b?w=800&q=80",
+    "description": "Spoon-shape side-sleeper down bag, fully recyclable.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "nemo-disco-30-endless-promise-sleeping-bag-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "nemo-dragonfly-osmo-1p-tent",
+    "name": "Dragonfly OSMO Ultralight 1P Tent",
+    "brand": "Nemo",
+    "price": 499.95,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-tent",
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Ultralight freestanding solo shelter in OSMO fabric.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "nemo-dragonfly-osmo-1p-tent-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 1
+      }
+    ]
+  },
+  {
+    "id": "nemo-hornet-elite-osmo-2p-tent",
+    "name": "Hornet Elite OSMO Ultralight 2P Tent",
+    "brand": "Nemo",
+    "price": 699.95,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-tent",
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Sub-2-pound two-person tent for serious ounce counters.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "nemo-hornet-elite-osmo-2p-tent-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "nemo-mayfly-osmo-2p-tent",
+    "name": "Mayfly OSMO Lightweight 2P Tent",
+    "brand": "Nemo",
+    "price": 330,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-tent",
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Livable lightweight backpacking shelter.",
+    "url": "https://www.travelcountry.com/shop/nemo/mayfly-osmo-2p-lightweight-backpacking-tent.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "nemo-mayfly-osmo-2p-tent-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 6
+      }
+    ]
+  },
+  {
+    "id": "nemo-aurora-2p-tent-footprint",
+    "name": "Aurora 2P Tent & Footprint",
+    "brand": "Nemo",
+    "price": 280,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-tent",
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Massive interior space with included footprint.",
+    "url": "https://www.travelcountry.com/shop/nemo/aurora-2p-tent-and-footprint.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "nemo-aurora-2p-tent-footprint-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "nemo-wagontop-4p-tent",
+    "name": "Wagontop Camping Tent 4 Person",
+    "brand": "Nemo",
+    "price": 500,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-tent",
+    "tags": [
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Stand-up-height family camping tent.",
+    "url": "https://www.travelcountry.com/shop/nemo/wagontop-camping-tent-4-person.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "nemo-wagontop-4p-tent-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
+  },
+  {
+    "id": "marmot-tungsten-2p-tent",
+    "name": "Tungsten 2 Person Tent",
+    "brand": "Marmot",
+    "price": 229,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-tent",
+    "tags": [
+      "backpack",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Dependable, easy-pitch backpacking workhorse.",
+    "url": "https://www.travelcountry.com/shop/marmot/tungsten-2-person-tent.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "marmot-tungsten-2p-tent-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "marmot-limestone-6p-tent",
+    "name": "Limestone 6P Tent",
+    "brand": "Marmot",
+    "price": 549,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-tent",
+    "tags": [
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Mega shelter for family basecamps.",
+    "url": "https://www.travelcountry.com/shop/marmot/limestone-6p-tent.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "marmot-limestone-6p-tent-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 2
+      }
+    ]
+  },
+  {
+    "id": "eno-singlenest-hammock",
+    "name": "SingleNest Hammock",
+    "brand": "ENO",
+    "price": 54.95,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-hammock",
+    "tags": [
+      "backpack",
+      "summer",
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "The pack-anywhere solo hammock — a Florida camping staple.",
+    "url": "https://www.travelcountry.com/shop/eno/singlenest-hammock.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eno-singlenest-hammock-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 8
+      }
+    ]
+  },
+  {
+    "id": "eno-doublenest-hammock",
+    "name": "DoubleNest Hammock",
+    "brand": "ENO",
+    "price": 74.95,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-hammock",
+    "tags": [
+      "backpack",
+      "summer",
+      "travel",
+      "multiday"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Room for two, packs to a grapefruit.",
+    "url": "https://www.travelcountry.com/shop/eno/doublenest-hammock.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eno-doublenest-hammock-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "eno-technest-hammock",
+    "name": "TechNest Hammock",
+    "brand": "ENO",
+    "price": 99.95,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-hammock",
+    "tags": [
+      "backpack",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Technical hammock with structural ridgeline.",
+    "url": "https://www.travelcountry.com/shop/eno/technest-hammock.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eno-technest-hammock-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 4
+      }
+    ]
+  },
+  {
+    "id": "eno-junglenest-hammock",
+    "name": "JungleNest Hammock",
+    "brand": "ENO",
+    "price": 129.95,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-hammock",
+    "tags": [
+      "backpack",
+      "multiday",
+      "summer",
+      "wet"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Integrated bug net for buggy Florida nights.",
+    "url": "https://www.travelcountry.com/shop/eno/junglenest-hammock.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eno-junglenest-hammock-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "eno-onelink-doublenest-sleep-system",
+    "name": "OneLink Sleep System DoubleNest Hammock",
+    "brand": "ENO",
+    "price": 199.95,
+    "category": "gear",
+    "slot": "tent",
+    "variant": "shelter-hammock",
+    "tags": [
+      "backpack",
+      "multiday",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80",
+    "description": "Complete hang kit: hammock, straps, bug net and rain tarp.",
+    "url": "https://www.travelcountry.com/shop/eno/onelink-sleep-system-doublenest-hammock.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "eno-onelink-doublenest-sleep-system-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "camelbak-chute-mag-bottle",
+    "name": "Chute Mag Bottle",
+    "brand": "CamelBak",
+    "price": 16,
+    "category": "gear",
+    "slot": "hydration",
+    "variant": "accessory-bottle",
+    "tags": [
+      "hike",
+      "travel",
+      "summer"
+    ],
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&q=80",
+    "description": "Leak-proof magnetic cap with high-flow spout.",
+    "url": "https://www.travelcountry.com/shop/camelbak/chute-bottle.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "camelbak-chute-mag-bottle-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 1
+      }
+    ]
+  },
+  {
+    "id": "camelbak-podium-chill-24oz",
+    "name": "Podium Chill 24oz Bottle",
+    "brand": "CamelBak",
+    "price": 13.99,
+    "category": "gear",
+    "slot": "hydration",
+    "variant": "accessory-bottle",
+    "tags": [
+      "hike",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1610824352934-c10d87b700cc?w=800&q=80",
+    "description": "Insulated squeeze bottle that keeps drinks cold twice as long.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "camelbak-podium-chill-24oz-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "camelbak-horizon-16oz-tumbler",
+    "name": "Horizon 16 oz Tumbler",
+    "brand": "CamelBak",
+    "price": 22,
+    "category": "gear",
+    "slot": "hydration",
+    "variant": "accessory-bottle",
+    "tags": [
+      "travel"
+    ],
+    "image": "https://images.unsplash.com/photo-1610824352934-c10d87b700cc?w=800&q=80",
+    "description": "Double-wall camp tumbler for coffee to cocktails.",
+    "url": "https://www.travelcountry.com/shop/camelbak/horizon-16-oz-tumbler.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "camelbak-horizon-16oz-tumbler-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "camelbak-fusion-3l-reservoir",
+    "name": "Fusion 3L Reservoir with Tru Zip",
+    "brand": "CamelBak",
+    "price": 48.99,
+    "category": "gear",
+    "slot": "hydration",
+    "variant": "accessory-bottle",
+    "tags": [
+      "hike",
+      "backpack",
+      "summer",
+      "hot"
+    ],
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&q=80",
+    "description": "Waterproof-zip 3L reservoir — easy to fill, easy to clean.",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "camelbak-fusion-3l-reservoir-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "hobie-mirage-outback-kayak",
+    "name": "Mirage Outback Kayak",
+    "brand": "Hobie",
+    "price": 3049,
+    "category": "paddle",
+    "slot": "kayak",
+    "variant": "vessel-kayak",
+    "tags": [
+      "paddle",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1502920514313-52581002a659?w=800&q=80",
+    "description": "The best-selling pedal fishing kayak, rigged and ready.",
+    "url": "https://www.travelcountry.com/shop/hobie/mirage-outback-kayak.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "hobie-mirage-outback-kayak-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 3
+      }
+    ]
+  },
+  {
+    "id": "hobie-mirage-pro-angler-12-kayak",
+    "name": "Mirage Pro Angler 12 Kayak",
+    "brand": "Hobie",
+    "price": 4199,
+    "category": "paddle",
+    "slot": "kayak",
+    "variant": "vessel-kayak",
+    "tags": [
+      "paddle",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1502920514313-52581002a659?w=800&q=80",
+    "description": "Tournament-grade pedal kayak with H-Rail rigging.",
+    "url": "https://www.travelcountry.com/shop/hobie/mirage-pro-angler-12-kayak.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "hobie-mirage-pro-angler-12-kayak-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 7
+      }
+    ]
+  },
+  {
+    "id": "hobie-mirage-pro-angler-14-kayak",
+    "name": "Mirage Pro Angler 14 Kayak",
+    "brand": "Hobie",
+    "price": 4499,
+    "category": "paddle",
+    "slot": "kayak",
+    "variant": "vessel-kayak",
+    "tags": [
+      "paddle",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1502920514313-52581002a659?w=800&q=80",
+    "description": "Maximum stability and storage for serious anglers.",
+    "url": "https://www.travelcountry.com/shop/hobie/mirage-pro-angler-14-kayak.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "hobie-mirage-pro-angler-14-kayak-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 5
+      }
+    ]
+  },
+  {
+    "id": "hobie-mirage-pro-angler-12-360xr-kayak",
+    "name": "Mirage Pro Angler 12 360XR Kayak 2024",
+    "brand": "Hobie",
+    "price": 5895,
+    "category": "paddle",
+    "slot": "kayak",
+    "variant": "vessel-kayak",
+    "tags": [
+      "paddle",
+      "water"
+    ],
+    "image": "https://images.unsplash.com/photo-1502920514313-52581002a659?w=800&q=80",
+    "description": "360-degree drive — fish in any direction.",
+    "url": "https://www.travelcountry.com/shop/hobie/mirage-pro-angler-12-360xr-kayak-2024.html",
+    "sizeType": "one-size",
+    "variants": [
+      {
+        "sku": "hobie-mirage-pro-angler-12-360xr-kayak-unisex-one-size",
+        "size": "One Size",
+        "fit": "unisex",
+        "inventoryQuantity": 7
+      }
+    ]
   }
 ]

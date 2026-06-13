@@ -5,7 +5,12 @@ import type { Product } from "@/lib/trip-schema";
 export function ProductCard({ product, size = "md" }: { product: Product; size?: "sm" | "md" | "lg" }) {
   const aspect = size === "lg" ? "aspect-[4/5]" : "aspect-square";
   return (
-    <Link href="#" className="product-card group">
+    <Link
+      href={product.url ?? "#"}
+      target={product.url ? "_blank" : undefined}
+      rel={product.url ? "noopener" : undefined}
+      className="product-card group"
+    >
       <div className={`${aspect} relative overflow-hidden bg-surface-2`}>
         <Image
           src={product.image}

@@ -37,6 +37,7 @@ export type TripParams = z.infer<typeof TripParams>;
 
 export const GearSlotEnum = z.enum([
   "boots",
+  "socks",
   "pack",
   "pants",
   "baselayer",
@@ -149,6 +150,7 @@ export interface Product {
   tags: string[];
   image: string;
   description: string;
+  url?: string; // live product page on travelcountry.com
   sizeType: SizeType;
   variants: ProductVariant[];
 }
@@ -156,6 +158,7 @@ export interface Product {
 // Slots worn on the body; everything else renders under "Pack it" on the gear sheet.
 export const WEAR_SLOTS: ReadonlySet<GearSlot> = new Set<GearSlot>([
   "boots",
+  "socks",
   "pants",
   "baselayer",
   "midlayer",
@@ -173,6 +176,7 @@ export const WEAR_SLOTS: ReadonlySet<GearSlot> = new Set<GearSlot>([
 
 export const SLOT_LABELS: Record<GearSlot, string> = {
   boots: "Footwear",
+  socks: "Socks",
   pack: "Pack",
   pants: "Pants",
   baselayer: "Base layer",
